@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T03:43:47.903053+00:00",
+  "checked_at": "2026-12-04T05:14:09.200221+00:00",
   "total": 4825,
   "results": [
     {
@@ -735,7 +735,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     {
       "id": 79,
@@ -1102,9 +1102,8 @@
       "title": "Left 4 Dead 2 Beta Restoration Project",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=413903495",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=413903495",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -4362,9 +4361,8 @@
       "title": "Half-Life: Decay PC Port",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=376774460",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=376774460",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -5616,9 +5614,8 @@
       "title": "YKnytt",
       "url": "https://youkaicountry.itch.io/yknytt",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://youkaicountry.itch.io/yknytt",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7958,8 +7955,9 @@
       "title": "Castlevania Simon's Destiny - a total conversion Doom mod",
       "url": "https://batandy.itch.io/simonsdestiny",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://batandy.itch.io/simonsdestiny",
       "consecutive_failures": 0
     },
     {
@@ -7979,7 +7977,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=js&band=suspect&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=0ee496114e0980ad45fd3df9635d3c17f9b96105e9a8f680ede9e21569ea4256&aud=forums.civfanatics.com&aid=d824453ca4811412e72f6fab47ff0d30",
+      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=js&band=suspect&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=b4c20c1b2ff7d6c961818a9b809f8df4acf17abe2ec3e90618f7f862763177a0&aud=forums.civfanatics.com&aid=9bd6f96f060386fc5696ff135e261579",
       "consecutive_failures": 0
     },
     {
@@ -8265,9 +8263,8 @@
       "title": "Civilisation 5 - Faerun",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=217840547",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=217840547",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -8936,7 +8933,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 46
+      "consecutive_failures": 47
     },
     {
       "id": 934,
@@ -8981,9 +8978,8 @@
       "title": "RimWorld - A Rimworld of Magic",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1201382956",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1201382956",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -8991,9 +8987,8 @@
       "title": "RimWorld - Android Tiers",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9001,9 +8996,8 @@
       "title": "RimWorld - PokeWorld",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=2652029657",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=2652029657",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9011,9 +9005,8 @@
       "title": "RimWorld - Save Our Ship 2",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1909914131",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1909914131",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9021,9 +9014,8 @@
       "title": "RimWorld - Vanilla Expanded",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1884025115",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1884025115",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9031,9 +9023,8 @@
       "title": "RimWorld - Zombieland",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=928376710",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=928376710",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9041,9 +9032,8 @@
       "title": "Saints Row 2 - Juiced Patch",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3291739005",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3291739005",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -12086,8 +12076,9 @@
       "title": "Warcraft adventures: Lord of the Clans - PC ScummVM",
       "url": "https://collectionchamber.blogspot.com/2016/09/warcraft-adventures-lord-of-clans.html",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://collectionchamber.blogspot.com/2016/09/warcraft-adventures-lord-of-clans.html",
       "consecutive_failures": 0
     },
     {
@@ -13472,7 +13463,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 46
+      "consecutive_failures": 47
     },
     {
       "id": 1468,
@@ -14939,9 +14930,8 @@
       "title": "Grand Theft Auto: Ready2Play",
       "url": "https://gtaforums.com/topic/986492-grand-theft-auto-ready2play-full-game-windows-version/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://gtaforums.com/topic/986492-grand-theft-auto-ready2play-full-game-windows-version/",
+      "status": "other",
+      "detail": "HTTP 403",
       "consecutive_failures": 0
     },
     {
@@ -16589,7 +16579,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 1794,
@@ -18875,9 +18865,8 @@
       "title": "Perfect Dark PC Port - Friends of Joanna 4-Player Counter + Co-Operative Mod",
       "url": "https://cylonicboom.itch.io/friends-of-joanna",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://cylonicboom.itch.io/friends-of-joanna",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -19780,9 +19769,8 @@
       "title": "Liberation Circuit",
       "url": "https://linleyh.itch.io/liberation-circuit",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://linleyh.itch.io/liberation-circuit",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -19870,8 +19858,9 @@
       "title": "Seen in Liberty City - GTA 3 PSP Remake",
       "url": "https://barcode-studia.ru/mods/silc/",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://barcode-studia.ru/mods/silc/",
       "consecutive_failures": 0
     },
     {
@@ -19958,9 +19947,8 @@
       "title": "SDL Scavenger",
       "url": "https://www.macintoshrepository.org/77329-sdl-scavenger",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.macintoshrepository.org/77329-sdl-scavenger",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -21326,7 +21314,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://github.com/SlickAmogus/silent-hill-decomp",
+      "final_url": "https://github.com/SlickAmogus/sh1pc",
       "consecutive_failures": 0
     },
     {
@@ -22242,9 +22230,8 @@
       "title": "Ace Combat 6: Fires of Liberation Recompilation",
       "url": "https://github.com/sal063/AC6_recomp",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/sal063/AC6_recomp",
+      "status": "other",
+      "detail": "HTTP 451",
       "consecutive_failures": 0
     },
     {
@@ -22252,9 +22239,8 @@
       "title": "Ace Combat 6 Recompilation",
       "url": "https://github.com/sal063/AC6_recomp",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/sal063/AC6_recomp",
+      "status": "other",
+      "detail": "HTTP 451",
       "consecutive_failures": 0
     },
     {
@@ -25205,7 +25191,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": 2687,
@@ -25274,7 +25260,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 2695,
@@ -25399,9 +25385,8 @@
       "title": "Ace Combat X Recompilation",
       "url": "https://github.com/sal063/Ace-Combat-X-Recompilation",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/sal063/Ace-Combat-X-Recompilation",
+      "status": "other",
+      "detail": "HTTP 451",
       "consecutive_failures": 0
     },
     {
@@ -25597,9 +25582,8 @@
       "title": "Rage Racer PC Port",
       "url": "https://github.com/khasinski/rage-racer-pc",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/khasinski/rage-racer-pc",
+      "status": "other",
+      "detail": "HTTP 451",
       "consecutive_failures": 0
     },
     {
@@ -25994,18 +25978,18 @@
       "title": "Amnesia: The Dark Descent for Android",
       "url": "https://createam.itch.io/sclerosis",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 2771,
       "title": "Penumbra: Black Plague for Android",
       "url": "https://createam.itch.io/antumbra",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 2772,
@@ -27551,7 +27535,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 2942,
@@ -28666,7 +28650,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://github.com/SlickAmogus/silent-hill-decomp/releases/tag/crossplatform-beta",
+      "final_url": "https://github.com/SlickAmogus/sh1pc/releases/tag/crossplatform-beta",
       "consecutive_failures": 0
     },
     {
@@ -30499,7 +30483,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 40
+      "consecutive_failures": 41
     },
     {
       "id": 3258,
@@ -31448,7 +31432,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 6
+      "consecutive_failures": 7
     },
     {
       "id": 3355,
@@ -33264,9 +33248,9 @@
       "title": "Double Dragons",
       "url": "https://doubledragonorg.itch.io/doubledragons",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "status": "other",
+      "detail": "HTTP 429",
+      "consecutive_failures": 0
     },
     {
       "id": 3562,
@@ -33434,7 +33418,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 3580,
@@ -34419,7 +34403,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 3680,
@@ -35514,7 +35498,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 3791,
@@ -35699,10 +35683,9 @@
       "title": "Tekken 6 Native on Windows with Rollback Netcode",
       "url": "https://github.com/Ekspym/Tekken6-native-online",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/Ekspym/Tekken6-native-online",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 3813,
@@ -36249,9 +36232,8 @@
       "title": "Gran Turismo Sport Recompilation",
       "url": "https://gitlab.com/rygt-team/RyGT/-/releases/gt-sport-2026-10-25",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://gitlab.com/rygt-team/RyGTS/-/releases/gt-sport-2026-10-25",
+      "status": "other",
+      "detail": "HTTP 403",
       "consecutive_failures": 0
     },
     {
@@ -37708,7 +37690,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 13
+      "consecutive_failures": 14
     },
     {
       "id": 4052,
@@ -37917,7 +37899,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 4074,
@@ -40432,7 +40414,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 4341,
@@ -41770,7 +41752,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4484,
@@ -41779,7 +41761,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4485,
@@ -41798,7 +41780,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4487,
@@ -41817,7 +41799,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4489,
@@ -42306,7 +42288,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4540,
@@ -42594,7 +42576,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 16
+      "consecutive_failures": 17
     },
     {
       "id": 4569,
@@ -43412,7 +43394,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": 4651,
@@ -43421,7 +43403,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 16
+      "consecutive_failures": 17
     },
     {
       "id": 4652,
@@ -43779,7 +43761,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 4688,
@@ -43928,7 +43910,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 4704,
@@ -45106,7 +45088,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "id": 4822,
