@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T15:29:00.942319+00:00",
+  "checked_at": "2026-12-09T17:55:42.434787+00:00",
   "total": 4825,
   "results": [
     {
@@ -343,8 +343,9 @@
       "title": "Castlevania Symphony of the Night Ultimate",
       "url": "https://sotn2018br.blogspot.com/2025/11/original-name-japanese-dracula-x-gekka.html?m=1",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://sotn2018br.blogspot.com/2025/11/original-name-japanese-dracula-x-gekka.html?m=1",
       "consecutive_failures": 0
     },
     {
@@ -734,7 +735,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 13
+      "consecutive_failures": 14
     },
     {
       "id": 79,
@@ -761,8 +762,9 @@
       "title": "Final Fantasy Renaissance",
       "url": "https://www.rengames.us/ffr",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://www.rengames.us/ffr",
       "consecutive_failures": 0
     },
     {
@@ -1406,8 +1408,9 @@
       "title": "Mega Man Legends - Rockman DASH: Great adventureon 5 Islands",
       "url": "https://www.rockman-corner.com/2025/03/rockman-dash-great-adventure-on-5.html?m=1",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://www.rockman-corner.com/2025/03/rockman-dash-great-adventure-on-5.html?m=1",
       "consecutive_failures": 0
     },
     {
@@ -2287,9 +2290,8 @@
       "title": "Sonic 2 HD",
       "url": "https://sonic2hd.com/download/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 202",
-      "final_url": "https://sonic2hd.com/download/",
+      "status": "other",
+      "detail": "HTTP 520",
       "consecutive_failures": 0
     },
     {
@@ -3915,8 +3917,9 @@
       "title": "Cube 2: Sauerbraten",
       "url": "http://sauerbraten.org/",
       "hidden": false,
-      "status": "other",
-      "detail": "TimeoutError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "http://sauerbraten.org/",
       "consecutive_failures": 0
     },
     {
@@ -3944,8 +3947,9 @@
       "title": "Daggerfall Unity",
       "url": "https://www.dfworkshop.net/",
       "hidden": false,
-      "status": "other",
-      "detail": "TimeoutError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://www.dfworkshop.net/",
       "consecutive_failures": 0
     },
     {
@@ -4121,8 +4125,9 @@
       "title": "EDuke32 - Duke Nukem 3D Port",
       "url": "https://www.eduke32.com/",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://www.eduke32.com/",
       "consecutive_failures": 0
     },
     {
@@ -4954,8 +4959,9 @@
       "title": "PCExhumed - Exhumed Powerslave Port",
       "url": "https://pcex.retrohost.net/",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://pcex.retrohost.net/",
       "consecutive_failures": 0
     },
     {
@@ -7972,7 +7978,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=js&band=suspect&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=82db34c1439480dc63c0c3920644b451a9a031e73d977e2c3f54614a3e7db345&aud=forums.civfanatics.com&aid=d51099a83529f2623a1451ddbecb02e7",
+      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=nojs&band=watch&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=bab923ed920dd94b0703c0284a0a1adce72e245dc4ad8fe1cea51a3cb2cd041b&aud=forums.civfanatics.com&aid=4bfab588727bc9a4709fe770df95d581",
       "consecutive_failures": 0
     },
     {
@@ -8928,7 +8934,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 51
+      "consecutive_failures": 52
     },
     {
       "id": 934,
@@ -8973,9 +8979,8 @@
       "title": "RimWorld - A Rimworld of Magic",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1201382956",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1201382956",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -8992,9 +8997,8 @@
       "title": "RimWorld - PokeWorld",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=2652029657",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=2652029657",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9002,9 +9006,8 @@
       "title": "RimWorld - Save Our Ship 2",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1909914131",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1909914131",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9012,9 +9015,8 @@
       "title": "RimWorld - Vanilla Expanded",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1884025115",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1884025115",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13462,7 +13464,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 51
+      "consecutive_failures": 52
     },
     {
       "id": 1468,
@@ -14449,8 +14451,9 @@
       "title": "Mk48.io",
       "url": "https://mk48.io/",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://mk48.io/",
       "consecutive_failures": 0
     },
     {
@@ -16578,7 +16581,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 1794,
@@ -18414,8 +18417,9 @@
       "title": "What A Mario World!",
       "url": "https://ralshi.itch.io/what-a-mario-world",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://ralshi.itch.io/what-a-mario-world",
       "consecutive_failures": 0
     },
     {
@@ -25190,7 +25194,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 2687,
@@ -25259,7 +25263,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 17
+      "consecutive_failures": 18
     },
     {
       "id": 2695,
@@ -25977,18 +25981,18 @@
       "title": "Amnesia: The Dark Descent for Android",
       "url": "https://createam.itch.io/sclerosis",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 2771,
       "title": "Penumbra: Black Plague for Android",
       "url": "https://createam.itch.io/antumbra",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 2772,
@@ -27534,7 +27538,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 14
+      "consecutive_failures": 15
     },
     {
       "id": 2942,
@@ -30181,8 +30185,9 @@
       "title": "Project Zomboid 3D Mod",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807334881",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807334881",
       "consecutive_failures": 0
     },
     {
@@ -30481,7 +30486,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 45
+      "consecutive_failures": 46
     },
     {
       "id": 3258,
@@ -31430,7 +31435,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 11
+      "consecutive_failures": 12
     },
     {
       "id": 3355,
@@ -33416,7 +33421,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 17
+      "consecutive_failures": 18
     },
     {
       "id": 3580,
@@ -33503,8 +33508,9 @@
       "title": "Gears Of War 3 PC Port",
       "url": "https://archive.org/details/project-jacinto",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 503",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://archive.org/details/project-jacinto",
       "consecutive_failures": 0
     },
     {
@@ -33891,8 +33897,9 @@
       "title": "Chuns Ready to Go Recomp Games",
       "url": "https://archive.org/details/@chun_s_ready-to-go_recomp_games",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 503",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://archive.org/details/@chun_s_ready-to-go_recomp_games",
       "consecutive_failures": 0
     },
     {
@@ -33980,7 +33987,7 @@
       "url": "https://web.archive.org/web/20261006055917/https://playgta5.com/",
       "hidden": false,
       "status": "other",
-      "detail": "HTTP 503",
+      "detail": "HTTP 401",
       "consecutive_failures": 0
     },
     {
@@ -34399,7 +34406,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 3680,
@@ -35383,9 +35390,8 @@
       "title": "RimWorld VR",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803720433",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803720433",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -35495,7 +35501,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 3791,
@@ -35683,7 +35689,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": 3813,
@@ -37678,7 +37684,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4051,
@@ -37687,7 +37693,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "id": 4052,
@@ -37896,7 +37902,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 17
+      "consecutive_failures": 18
     },
     {
       "id": 4074,
@@ -39881,8 +39887,9 @@
       "title": "Project Zomboid VR",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=3809306528",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=3809306528",
       "consecutive_failures": 0
     },
     {
@@ -40030,8 +40037,9 @@
       "title": "Fire Emblem: Three Houses Recompilation ",
       "url": "https://gitlab.com/onerag90/fe3h-recomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://gitlab.com/onerag90/fe3h-recomp",
       "consecutive_failures": 0
     },
     {
@@ -40411,7 +40419,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 4341,
@@ -41749,7 +41757,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 4484,
@@ -41758,7 +41766,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 4485,
@@ -41777,7 +41785,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 4487,
@@ -41796,7 +41804,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 4489,
@@ -42285,7 +42293,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 4540,
@@ -42573,7 +42581,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     {
       "id": 4569,
@@ -43390,7 +43398,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 4651,
@@ -43399,7 +43407,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     {
       "id": 4652,
@@ -43757,7 +43765,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     {
       "id": 4688,
@@ -43906,7 +43914,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     {
       "id": 4704,
@@ -45054,7 +45062,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4819,
@@ -45063,7 +45071,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4820,
@@ -45080,9 +45088,10 @@
       "title": "Crash Twinsanity Nintendo Switch Port ",
       "url": "https://github.com/dampestwriter/reNsanity",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/dampestwriter/reNsanity",
+      "consecutive_failures": 0
     },
     {
       "id": 4822,
@@ -45870,7 +45879,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4901,
