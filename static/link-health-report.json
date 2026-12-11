@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T19:32:25.336198+00:00",
+  "checked_at": "2026-12-11T20:47:42.056641+00:00",
   "total": 4825,
   "results": [
     {
@@ -36,9 +36,8 @@
       "title": "All Hell Unleashed",
       "url": "https://8bitslasher.itch.io/ahu666",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://8bitslasher.itch.io/ahu666",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -66,9 +65,8 @@
       "title": "AMC Squad",
       "url": "https://amcsquad.itch.io/game",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://amcsquad.itch.io/game",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -86,9 +84,8 @@
       "title": "Banjo Kazooie Nostalgia 64",
       "url": "https://youtu.be/-niehkOWOKg?si=Na1yDdAOiR7URSDP",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=Na1yDdAOiR7URSDP&v=-niehkOWOKg&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -96,9 +93,8 @@
       "title": "Banjo Kazooie The Corrupted Jiggys",
       "url": "https://youtu.be/d5lUT7SSAgg?si=OVsXeH6AOXAxka8k",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=OVsXeH6AOXAxka8k&v=d5lUT7SSAgg&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -106,9 +102,8 @@
       "title": "Banjo Kazooie The Lair Witch Project",
       "url": "https://youtu.be/dfOERKSm_UE?si=PQOBo8Oj9y1mpraa",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=PQOBo8Oj9y1mpraa&v=dfOERKSm_UE&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -166,9 +161,8 @@
       "title": "Blink 182 N64",
       "url": "https://alarconos.itch.io/videogame182",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://alarconos.itch.io/videogame182",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -186,9 +180,8 @@
       "title": "Bubble Bobble C64 Remastered",
       "url": "https://daves-retro-forge.itch.io/bubble-bobble-c64-remastered",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://daves-retro-forge.itch.io/bubble-bobble-c64-remastered",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -206,9 +199,8 @@
       "title": "Capoeira Fighter 3 Legacy Edition",
       "url": "https://rubbersharkman.itch.io/capoeira-fighter-3-legacy-edition",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://rubbersharkman.itch.io/capoeira-fighter-3-legacy-edition",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -372,9 +364,8 @@
       "title": "Celeste 64",
       "url": "https://maddymakesgamesinc.itch.io/celeste64",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://maddymakesgamesinc.itch.io/celeste64",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -519,9 +510,8 @@
       "title": "Dead Space Demake",
       "url": "https://brumley53.itch.io/dead-space-demake",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://brumley53.itch.io/dead-space-demake",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -594,9 +584,8 @@
       "title": "Double Dragon One",
       "url": "https://ozzyouzo.itch.io/double-dragon",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://ozzyouzo.itch.io/double-dragon",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -703,9 +692,8 @@
       "title": "Elden Ring Gameboy Demake",
       "url": "https://shin.itch.io/elden-ring-gb",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://shin.itch.io/elden-ring-gb",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -735,7 +723,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 79,
@@ -1122,9 +1110,8 @@
       "title": "Licar",
       "url": "https://drummyfish.itch.io/licar",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://drummyfish.itch.io/licar",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -1142,9 +1129,8 @@
       "title": "Life is Strange Love is Strange",
       "url": "https://teamrumblebee.itch.io/lisvn",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://teamrumblebee.itch.io/lisvn",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -1152,8 +1138,9 @@
       "title": "UFO: Alien Invasion",
       "url": "https://sourceforge.net/projects/ufoai/",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://sourceforge.net/projects/ufoai/",
       "consecutive_failures": 0
     },
     {
@@ -1231,9 +1218,8 @@
       "title": "Mario Golf N64 - Pro Edition 1.1",
       "url": "https://youtu.be/JCBegP3cCtk?si=kkOcvmFp-9A-099B",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=kkOcvmFp-9A-099B&v=JCBegP3cCtk&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -1526,8 +1512,9 @@
       "title": "Mega Pang - Megadrive Genesis Port of Super Pang",
       "url": "https://rcampeador.itch.io/megapang",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://rcampeador.itch.io/megapang",
       "consecutive_failures": 0
     },
     {
@@ -1711,9 +1698,8 @@
       "title": "Need For Speed Most Wanted Redux V3",
       "url": "https://youtu.be/9nnmeXzm1oQ?si=wwp4CJAIuCJT_Pld",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=wwp4CJAIuCJT_Pld&v=9nnmeXzm1oQ&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -1759,9 +1745,8 @@
       "title": "Nightmare Kart",
       "url": "https://b0tster.itch.io/nmkart",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://b0tster.itch.io/nmkart",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -1829,9 +1814,8 @@
       "title": "Outrun - Gameboy Colour Port",
       "url": "https://rocketshippark.itch.io/what-if-outrun",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://rocketshippark.itch.io/what-if-outrun",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -2033,9 +2017,8 @@
       "title": "Power Bomberman",
       "url": "https://www.bombermanboard.com/viewtopic.php?t=1925",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.bombermanboard.com/viewtopic.php?t=1925",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -2083,9 +2066,8 @@
       "title": "Resident Evil 2 FPS",
       "url": "https://perroautonomo.itch.io/biohazard-2",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://perroautonomo.itch.io/biohazard-2",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -2123,9 +2105,8 @@
       "title": "Rick Dangerous DX - Megadrive Genesis Port",
       "url": "https://z-team.itch.io/rick-dangerous-dx",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://z-team.itch.io/rick-dangerous-dx",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -2289,8 +2270,9 @@
       "title": "Sonic 2 HD",
       "url": "https://sonic2hd.com/download/",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 520",
+      "status": "working",
+      "detail": "HTTP 202",
+      "final_url": "https://sonic2hd.com/download/",
       "consecutive_failures": 0
     },
     {
@@ -2298,9 +2280,8 @@
       "title": "Sonic And The Hedgehogs",
       "url": "https://evilbritishguy.itch.io/sonic-and-the-hedgehogs",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://evilbritishguy.itch.io/sonic-and-the-hedgehogs",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -2497,9 +2478,8 @@
       "title": "Sonic Smackdown",
       "url": "https://arcforged.itch.io/sonic-smackdown",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://arcforged.itch.io/sonic-smackdown",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -2597,9 +2577,8 @@
       "title": "Squid Games - Gameboy Fan Game",
       "url": "https://64bitsanimation.itch.io/squid-game-boy?ref=retrododo.com",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://64bitsanimation.itch.io/squid-game-boy?ref=retrododo.com",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -2851,9 +2830,8 @@
       "title": "Super Mario Bros. Wonder Demake",
       "url": "https://shafox.itch.io/super-mario-bros-wonder",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://shafox.itch.io/super-mario-bros-wonder",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -3173,9 +3151,8 @@
       "title": "The Legend of Banjo-Kazooie The Bear Waker Deluxe",
       "url": "https://youtu.be/lBObk1gfPaY?si=_vb4c14JIBFqMZD7",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=_vb4c14JIBFqMZD7&v=lBObk1gfPaY&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -3453,9 +3430,8 @@
       "title": "Xenosaga Pied Piper - Fan Recreation",
       "url": "https://cyclonefox.itch.io/xenosaga-pied-piper",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://cyclonefox.itch.io/xenosaga-pied-piper",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -3463,9 +3439,8 @@
       "title": "Xenosaga Pied Piper in Browser",
       "url": "https://cyclonefox.itch.io/xenosaga-pied-piper",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://cyclonefox.itch.io/xenosaga-pied-piper",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -3541,8 +3516,9 @@
       "title": "Zelda: Oni Link Begins",
       "url": "https://sourceforge.net/projects/zeldaolb/",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://sourceforge.net/projects/zeldaolb/",
       "consecutive_failures": 0
     },
     {
@@ -3550,9 +3526,8 @@
       "title": "Zenless Zone Zero on Steam Deck",
       "url": "https://youtu.be/uZEZy7jxj30?si=yJFMHmmYkM1buZz6",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=yJFMHmmYkM1buZz6&v=uZEZy7jxj30&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -3688,9 +3663,8 @@
       "title": "Arkhenaten",
       "url": "https://dalerank.itch.io/akhenaten",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://dalerank.itch.io/akhenaten",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -3868,9 +3842,8 @@
       "title": "Conflict 3049",
       "url": "https://matty77.itch.io/conflict-3049",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://matty77.itch.io/conflict-3049",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -4046,9 +4019,8 @@
       "title": "Doom 64 EX",
       "url": "https://www.pcgamingwiki.com/wiki/Doom_64_EX#google_vignette",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.pcgamingwiki.com/wiki/Doom_64_EX#google_vignette",
+      "status": "other",
+      "detail": "HTTP 403",
       "consecutive_failures": 0
     },
     {
@@ -4303,8 +4275,9 @@
       "title": "Frets on Fire",
       "url": "https://fretsonfire.sourceforge.net/",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://fretsonfire.sourceforge.net/",
       "consecutive_failures": 0
     },
     {
@@ -4362,8 +4335,9 @@
       "title": "Half-Life: Decay PC Port",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=376774460",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=376774460",
       "consecutive_failures": 0
     },
     {
@@ -4471,8 +4445,9 @@
       "title": "KaM Remake",
       "url": "https://www.kamremake.com/download/",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://www.kamremake.com/download/",
       "consecutive_failures": 0
     },
     {
@@ -5159,9 +5134,8 @@
       "title": "The Simpsons Hit & Run PC Port",
       "url": "https://youtu.be/QV-70fe4hWc?si=F0Ne5n0lMlxeUhth",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=F0Ne5n0lMlxeUhth&v=QV-70fe4hWc&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -5239,8 +5213,9 @@
       "title": "The Ur-Quan Masters - Star Control 2 Port",
       "url": "https://sc2.sourceforge.net/",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://sc2.sourceforge.net/",
       "consecutive_failures": 0
     },
     {
@@ -5496,9 +5471,8 @@
       "title": "Ultima VII Revisited",
       "url": "https://www.u7revisited.com/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.u7revisited.com/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -5834,9 +5808,8 @@
       "title": "Bully Online",
       "url": "https://youtu.be/2J0_BnWKvEA?si=6W-N4UdbE67sWjDk",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=6W-N4UdbE67sWjDk&v=2J0_BnWKvEA&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -5874,9 +5847,8 @@
       "title": "Castlevania Symphony of the Night - Megadrive Genesis Port - Demo",
       "url": "https://youtu.be/GoPpWU7y70w?si=A13ivHXfmWDOz3Xe",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=A13ivHXfmWDOz3Xe&v=GoPpWU7y70w&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -5974,9 +5946,8 @@
       "title": "Crash: Twinsanity Remake",
       "url": "https://youtu.be/7y3MXMaWWug?si=jMgS0GkZtigdUvX5",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=jMgS0GkZtigdUvX5&v=7y3MXMaWWug&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -6134,9 +6105,8 @@
       "title": "EarthBound Beginnings Remake",
       "url": "https://youtu.be/h9ppmP7eG2Q?si=llithvZsPJ_Li4oN",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=llithvZsPJ_Li4oN&v=h9ppmP7eG2Q&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -6144,9 +6114,8 @@
       "title": "Elden Ring: Morrowind Overhaul Mod",
       "url": "https://youtu.be/n89NFtIUWDI?si=fNfYg_4YLM_Blk1-",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=fNfYg_4YLM_Blk1-&v=n89NFtIUWDI&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -6164,9 +6133,8 @@
       "title": "Fallout: Bakersfield - Doom total conversion Mod (GZDoom Wad)",
       "url": "https://youtu.be/6e8WrmOibpM?si=I-YCVDzgAUP_bodh",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=I-YCVDzgAUP_bodh&v=6e8WrmOibpM&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -6674,9 +6642,8 @@
       "title": "Mega Castlevania IV",
       "url": "https://youtu.be/5PPOKBR3bQk?si=sxKPeItjeypAylaV",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=sxKPeItjeypAylaV&v=5PPOKBR3bQk&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7044,9 +7011,8 @@
       "title": "Project Green",
       "url": "https://youtu.be/e393g4U4xUU?si=rTY788C-KdflwLch",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=rTY788C-KdflwLch&v=e393g4U4xUU&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7064,9 +7030,8 @@
       "title": "Rayman 3: Havok Reignited Remake",
       "url": "https://youtu.be/XjeTYHk9c5c?si=dQyFhBhOywMb88KL",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=dQyFhBhOywMb88KL&v=XjeTYHk9c5c&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7144,9 +7109,8 @@
       "title": "Secret of Mana PC-Engine Port",
       "url": "https://kaffeeware.itch.io/secret-of-mana-pce",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://kaffeeware.itch.io/secret-of-mana-pce",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7194,9 +7158,8 @@
       "title": "Skyblivion",
       "url": "https://youtu.be/LwUibq6wBn4?si=RzqLY7QaIEZjBOBj",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=RzqLY7QaIEZjBOBj&v=LwUibq6wBn4&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7214,9 +7177,8 @@
       "title": "Skywind",
       "url": "https://tesrskywind.com/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://tesrskywind.com/",
+      "status": "other",
+      "detail": "HTTP 401",
       "consecutive_failures": 0
     },
     {
@@ -7304,9 +7266,8 @@
       "title": "Sonic Rush Rerun - PC Port",
       "url": "https://youtu.be/I5mGwM-uikw?si=w0LLmprSc0FLeIzI",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=w0LLmprSc0FLeIzI&v=I5mGwM-uikw&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7474,9 +7435,8 @@
       "title": "Super Mario Odyssey - A Galaxy Story",
       "url": "https://youtu.be/KnslfMOZ5dY?si=n2Is3Od8bCXdC1Ph",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=n2Is3Od8bCXdC1Ph&v=KnslfMOZ5dY&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7584,9 +7544,8 @@
       "title": "The Legend of Zelda: Tears of the Kingdom Online",
       "url": "https://youtu.be/XbymS6mbg48?si=KFNXWmiYHKlPtGQs",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=KFNXWmiYHKlPtGQs&v=XbymS6mbg48&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7664,8 +7623,9 @@
       "title": "Twisted Metal Decompilation",
       "url": "https://github.com/abelbriggs1/tm1_decomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 504",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/OpenTrac/tm1_Re-Arc",
       "consecutive_failures": 0
     },
     {
@@ -7703,9 +7663,8 @@
       "title": "Unreal Redux",
       "url": "https://youtu.be/Pw8zyKdyQsQ?si=78Pc4S6ln60wqiDa",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=78Pc4S6ln60wqiDa&v=Pw8zyKdyQsQ&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7956,9 +7915,8 @@
       "title": "Castlevania Simon's Destiny - a total conversion Doom mod",
       "url": "https://batandy.itch.io/simonsdestiny",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://batandy.itch.io/simonsdestiny",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7978,7 +7936,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=nojs&band=watch&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=eacfa0bbaee238049e30bd83e10b22d9d9b97616be83c1a218f0401ddc896009&aud=forums.civfanatics.com&aid=f066ffcc4a758ddc1b4dc61a8c4582f9",
+      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=nojs&band=watch&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=a171cd14e33bde241f2b097e354831d3ce437fe741c61ddc206f1614c409dc93&aud=forums.civfanatics.com&aid=8a13487715a474398b68845a30e9732d",
       "consecutive_failures": 0
     },
     {
@@ -8264,8 +8222,9 @@
       "title": "Civilisation 5 - Faerun",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=217840547",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=217840547",
       "consecutive_failures": 0
     },
     {
@@ -8384,9 +8343,8 @@
       "title": "Final Fantasy 7 7th Heaven Mod",
       "url": "https://youtu.be/wNguRldtIqk?si=fNjXSMn9buolXYYc",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=fNjXSMn9buolXYYc&v=wNguRldtIqk&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -8403,9 +8361,8 @@
       "title": "Final Fantasy 7 Satsuki Yatoshi SYW Mod",
       "url": "https://youtu.be/4aaaDnCE82g?si=mAFFS_zu-alAn3pk",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=mAFFS_zu-alAn3pk&v=4aaaDnCE82g&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -8644,9 +8601,8 @@
       "title": "Mario Kart 64 - Amped Up",
       "url": "https://youtu.be/vvg20Gd58WA?si=-3Rx0-7ekPZct7n4",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=-3Rx0-7ekPZct7n4&v=vvg20Gd58WA&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -8814,9 +8770,8 @@
       "title": "Persona 3 FES HD Overhaul Mod & Widescreen Patch",
       "url": "https://youtu.be/deFqMs1tBYo?si=suNlZLJ4J0aL0pU1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=suNlZLJ4J0aL0pU1&v=deFqMs1tBYo&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -8934,7 +8889,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 53
+      "consecutive_failures": 54
     },
     {
       "id": 934,
@@ -8979,8 +8934,9 @@
       "title": "RimWorld - A Rimworld of Magic",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1201382956",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1201382956",
       "consecutive_failures": 0
     },
     {
@@ -8988,8 +8944,9 @@
       "title": "RimWorld - Android Tiers",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863",
       "consecutive_failures": 0
     },
     {
@@ -8997,8 +8954,9 @@
       "title": "RimWorld - PokeWorld",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=2652029657",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=2652029657",
       "consecutive_failures": 0
     },
     {
@@ -9006,8 +8964,9 @@
       "title": "RimWorld - Save Our Ship 2",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1909914131",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1909914131",
       "consecutive_failures": 0
     },
     {
@@ -9015,8 +8974,9 @@
       "title": "RimWorld - Vanilla Expanded",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=1884025115",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=1884025115",
       "consecutive_failures": 0
     },
     {
@@ -9024,8 +8984,9 @@
       "title": "RimWorld - Zombieland",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=928376710",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=928376710",
       "consecutive_failures": 0
     },
     {
@@ -9033,8 +8994,9 @@
       "title": "Saints Row 2 - Juiced Patch",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3291739005",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3291739005",
       "consecutive_failures": 0
     },
     {
@@ -9169,8 +9131,9 @@
       "title": "Spiderman - Multiplayer Mod",
       "url": "https://www.patreon.com/hbgda/home",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://www.patreon.com/cw/hbgda/home",
       "consecutive_failures": 0
     },
     {
@@ -9216,9 +9179,8 @@
       "title": "Starfield - Steam Deck Essentials Mod Install Guide",
       "url": "https://youtu.be/T5rQBbcV_AY?si=38PNEz8T3WE4RFtZ",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=38PNEz8T3WE4RFtZ&v=T5rQBbcV_AY&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9263,9 +9225,8 @@
       "title": "Super Mario Sunshine - Super Mario Eclipse",
       "url": "https://youtu.be/8zABT16mGuY?si=WP1zK92GIvLqmFkL",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=WP1zK92GIvLqmFkL&v=8zABT16mGuY&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9273,9 +9234,8 @@
       "title": "Super Mario 3D Land - Super Mario Expedition 2",
       "url": "https://youtu.be/Ko2ChgbARnU?si=xX_6YhMwIvBN6Lw4",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=xX_6YhMwIvBN6Lw4&v=Ko2ChgbARnU&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -9423,9 +9383,8 @@
       "title": "The Simpsons Hit & Run - Futurama Overhaul Mod",
       "url": "https://youtu.be/JKPz3PE7_4s?si=NJxOrfo5alaNzB9C",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=NJxOrfo5alaNzB9C&v=JKPz3PE7_4s&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -11378,9 +11337,8 @@
       "title": "Paper Mario 64",
       "url": "https://m.youtube.com/watch?v=fO0Hqhk7qxA",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?app=desktop&v=fO0Hqhk7qxA",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -11528,9 +11486,8 @@
       "title": "Vagrant Story on Duckstation",
       "url": "https://www.youtube.com/watch?v=ouLFjGqcgRQ&t=43s&ab_channel=IceBullet",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?v=ouLFjGqcgRQ&t=43s&ab_channel=IceBullet",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -11618,9 +11575,8 @@
       "title": "Aladdin (NTSC) NES Prototype",
       "url": "https://www.gamesthatwerent.com/2025/07/aladdin-nes-prototype/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2025/07/aladdin-nes-prototype/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11638,9 +11594,8 @@
       "title": "Apocalypse 2 - SNES",
       "url": "https://www.gamesthatwerent.com/2013/02/apocalypse-super-nintendo/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2013/02/apocalypse-super-nintendo/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11787,9 +11742,8 @@
       "title": "Eddie's puzzleTime - Gameboy",
       "url": "https://www.gamesthatwerent.com/2019/11/eddies-puzzle-time-nintendo-game-boy-released/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2019/11/eddies-puzzle-time-nintendo-game-boy-released/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11797,9 +11751,8 @@
       "title": "Frog Dude - Megadrive",
       "url": "https://www.gamesthatwerent.com/2014/02/frog-dude-megadrive-and-alfred-chicken-amiga-prototypes-released/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2014/02/frog-dude-megadrive-and-alfred-chicken-amiga-prototypes-released/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11817,9 +11770,8 @@
       "title": "It Came From The Desert - Megadrive",
       "url": "https://www.gamesthatwerent.com/2024/10/it-came-from-the-desert/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2024/10/it-came-from-the-desert/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11847,9 +11799,8 @@
       "title": "mechanoids 2 - SNES",
       "url": "https://www.gamesthatwerent.com/2025/04/mechanoids-2-the-final-conflict/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2025/04/mechanoids-2-the-final-conflict/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11857,9 +11808,8 @@
       "title": "Mia Hamm Soccer 64 Prototypes",
       "url": "https://www.gamesthatwerent.com/2025/08/mia-hamm-soccer-64-prototypes/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2025/08/mia-hamm-soccer-64-prototypes/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11867,9 +11817,8 @@
       "title": "Nigel Mansell World Championship - C64",
       "url": "https://www.gamesthatwerent.com/gtw64/nigel-mansell-world-championship/#tabs-downloads",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/gtw64/nigel-mansell-world-championship/#tabs-downloads",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11887,9 +11836,8 @@
       "title": "Populous - NES",
       "url": "https://www.gamesthatwerent.com/2025/03/populous/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2025/03/populous/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11897,9 +11845,8 @@
       "title": "Porky Pig's Haunted Holiday - SNES",
       "url": "https://www.gamesthatwerent.com/2025/07/porky-pigs-haunted-holiday-snes-prototypes/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2025/07/porky-pigs-haunted-holiday-snes-prototypes/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11907,9 +11854,8 @@
       "title": "Putty Squad - Megadrive",
       "url": "https://www.gamesthatwerent.com/2020/12/putty-squad/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2020/12/putty-squad/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11937,9 +11883,8 @@
       "title": "Resident Evil - Gameboy Colour",
       "url": "https://www.gamesthatwerent.com/2025/12/resident-evil/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2025/12/resident-evil/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11947,9 +11892,8 @@
       "title": "Robocop - PSone",
       "url": "https://www.gamesthatwerent.com/2012/01/exclusive-tech-demos-for-robocop-and-gen-13-on-the-ps-one-available-to-download/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2012/01/exclusive-tech-demos-for-robocop-and-gen-13-on-the-ps-one-available-to-download/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11977,9 +11921,8 @@
       "title": "Sensible Soccer - NES",
       "url": "https://www.gamesthatwerent.com/2025/03/sensible-soccer/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2025/03/sensible-soccer/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -11997,9 +11940,8 @@
       "title": "Team SAS - Xbox",
       "url": "https://www.gamesthatwerent.com/2024/12/team-sas/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2024/12/team-sas/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -12007,9 +11949,8 @@
       "title": "The Addams Family: Pugsley's Scavanger Hunt (NES) Prototypes",
       "url": "https://www.gamesthatwerent.com/2025/05/the-addams-family-pugsleys-scavenger-hunt-nes-prototypes/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2025/05/the-addams-family-pugsleys-scavenger-hunt-nes-prototypes/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -12067,9 +12008,8 @@
       "title": "Virtua Hamster - Sega 32X",
       "url": "https://www.gamesthatwerent.com/2020/10/virtua-hamster/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2020/10/virtua-hamster/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -12672,8 +12612,9 @@
       "title": "Maple Story DS - Nintendo DS",
       "url": "https://gbatemp.net/threads/maplestory-ds-2025-full-english-translation-complete.677209/",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://gbatemp.net/threads/maplestory-ds-2025-full-english-translation-complete.677209/",
       "consecutive_failures": 0
     },
     {
@@ -13297,9 +13238,8 @@
       "title": "Emudeck beginners guide",
       "url": "https://www.youtube.com/watch?v=M1JwSQMINnU&ab_channel=MonroeWorld",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?v=M1JwSQMINnU&ab_channel=MonroeWorld",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13345,9 +13285,8 @@
       "title": "How to patch a ROM",
       "url": "https://youtu.be/H6P7N4po1hM?si=V-_3Iyn9YvEOa0RG",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=V-_3Iyn9YvEOa0RG&v=H6P7N4po1hM&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13365,9 +13304,8 @@
       "title": "How to install HD Textures for DuckStation",
       "url": "https://www.youtube.com/watch?v=ICc0mWPJdUM&ab_channel=WarpedPolygon",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?v=ICc0mWPJdUM&ab_channel=WarpedPolygon",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13375,9 +13313,8 @@
       "title": "How to install HD Textures for PCSX2",
       "url": "https://www.youtube.com/watch?v=kGf5t5U5Ays&ab_channel=GeniusBug",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?v=kGf5t5U5Ays&ab_channel=GeniusBug",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13385,9 +13322,8 @@
       "title": "How to install HD Textures for PPSSPP",
       "url": "https://www.youtube.com/watch?v=YvSXzC2c3pg&ab_channel=GeniusBug",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?v=YvSXzC2c3pg&ab_channel=GeniusBug",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13425,9 +13361,8 @@
       "title": "Minecraft on Steam Deck",
       "url": "https://youtu.be/WRwJ8c4bTpA?si=NsC7lUIZ2JPLGWGQ",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=NsC7lUIZ2JPLGWGQ&v=WRwJ8c4bTpA&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13435,8 +13370,9 @@
       "title": "PhysX fix for Linux Steam Deck",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2780134576",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2780134576",
       "consecutive_failures": 0
     },
     {
@@ -13464,7 +13400,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 53
+      "consecutive_failures": 54
     },
     {
       "id": 1468,
@@ -13892,9 +13828,8 @@
       "title": "The Last of Us Demake Browser Game",
       "url": "https://mourilo.itch.io/the-last-of-us-demastered?ref=retrododo.com",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://mirtilowgames.itch.io/the-last-of-us-demastered",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -14022,9 +13957,8 @@
       "title": "Shattered Pixel Dungeon",
       "url": "https://shattered-pixel.itch.io/shattered-pixel-dungeon",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://shattered-pixel.itch.io/shattered-pixel-dungeon",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -14361,9 +14295,8 @@
       "title": "Red Runner",
       "url": "https://bayat.itch.io/red-runner",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://bayat.itch.io/red-runner",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -14421,9 +14354,8 @@
       "title": "Dead Ascend",
       "url": "https://blackgrain.itch.io/dead-ascend",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://blackgrain.itch.io/dead-ascend",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -14842,9 +14774,8 @@
       "title": "Minima",
       "url": "https://feneric.itch.io/minima",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://feneric.itch.io/minima",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -14862,9 +14793,8 @@
       "title": "MOTHER: Encore",
       "url": "https://mother-encore.itch.io/mother-encore",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://mother-encore.itch.io/mother-encore",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -14882,9 +14812,8 @@
       "title": "The Freak Circus",
       "url": "https://garula.itch.io/the-freak-circus",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://garula.itch.io/the-freak-circus",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -15010,9 +14939,8 @@
       "title": "Heart of the Alien N64 Port",
       "url": "https://old-pirate.itch.io/heart-of-the-alien-n64",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://old-pirate.itch.io/heart-of-the-alien-n64",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -15048,9 +14976,8 @@
       "title": "Celeste Classic PSX",
       "url": "https://bonnie-games.itch.io/celeste-classic-psx",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://bonnie-studios.itch.io/celeste-classic-collection-psx",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -15078,9 +15005,8 @@
       "title": "Super Mario CD Super Mario 64 for the PS1",
       "url": "https://youtu.be/ogc-BAuQEGw?si=biUDDwz2ln5BR0qY",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=biUDDwz2ln5BR0qY&v=ogc-BAuQEGw&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -15167,9 +15093,8 @@
       "title": "Fallout The New West",
       "url": "https://youtu.be/KY5X0G_05h0?si=-1DM55tQkS3nQvB8",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.youtube.com/watch?si=-1DM55tQkS3nQvB8&v=KY5X0G_05h0&feature=youtu.be",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -15430,9 +15355,9 @@
       "title": "Goodboy Galaxy Emulator Rumble Patch​",
       "url": "https://goodboygalaxy.com/wiki/doku.php?id=rumble",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 1674,
@@ -15540,9 +15465,8 @@
       "title": "Super Luigi RPG Star Powered​",
       "url": "https://will319.itch.io/super-luigi-rpg-star-powered",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://will319.itch.io/super-luigi-rpg-star-powered",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -16581,7 +16505,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 1794,
@@ -18475,9 +18399,8 @@
       "title": "Star Wars Jedi: Survivor - Camera and Animation Stutter Fix",
       "url": "https://community.pcgamingwiki.com/files/file/3924-star-wars-jedi-survivor-camera-and-animation-stutter-fix/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://community.pcgamingwiki.com/files/file/3924-star-wars-jedi-survivor-camera-and-animation-stutter-fix/",
+      "status": "other",
+      "detail": "HTTP 403",
       "consecutive_failures": 0
     },
     {
@@ -18620,9 +18543,8 @@
       "title": "Castlevania Order of Shadows Golden Belmont",
       "url": "https://elvies.itch.io/castlevania-order-of-shadows-gbc",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://elvies.itch.io/castlevania-order-of-shadows-gbc",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -18848,9 +18770,8 @@
       "title": "Celeste Classic Sega Saturn Port",
       "url": "https://en83.itch.io/celeste-classic-for-sega-saturn",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://en83.itch.io/celeste-classic-for-sega-saturn",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -18867,9 +18788,8 @@
       "title": "Perfect Dark PC Port - Friends of Joanna 4-Player Counter + Co-Operative Mod",
       "url": "https://cylonicboom.itch.io/friends-of-joanna",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://cylonicboom.itch.io/friends-of-joanna",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -19296,9 +19216,8 @@
       "title": "Friday the 13th Revisited",
       "url": "https://zeichigames.itch.io/friday-the-13th-revisited-for-gbc",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://zeichigames.itch.io/friday-the-13th-revisited-for-gbc",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -19493,8 +19412,9 @@
       "title": "Hero of Allacrost",
       "url": "https://sourceforge.net/projects/allacrost/",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://sourceforge.net/projects/allacrost/",
       "consecutive_failures": 0
     },
     {
@@ -19772,9 +19692,8 @@
       "title": "Liberation Circuit",
       "url": "https://linleyh.itch.io/liberation-circuit",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://linleyh.itch.io/liberation-circuit",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -19802,8 +19721,9 @@
       "title": "Steam Sky",
       "url": "https://thindil.itch.io/steam-sky",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://thindil.itch.io/steam-sky",
       "consecutive_failures": 0
     },
     {
@@ -19910,9 +19830,8 @@
       "title": "Shadow Over the Twelve Lands",
       "url": "https://btco.itch.io/shadow-over-the-twelve-lands",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://btco.itch.io/shadow-over-the-twelve-lands",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -19960,8 +19879,9 @@
       "title": "SDL Asylum",
       "url": "https://sdl-asylum.sourceforge.net/main.html",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://sdl-asylum.sourceforge.net/main.html",
       "consecutive_failures": 0
     },
     {
@@ -20377,9 +20297,8 @@
       "title": "Mega Man DXtreme",
       "url": "https://tomycase.itch.io/megaman-dxtreme",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://tomycase.itch.io/megaman-dxtreme",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -20812,9 +20731,8 @@
       "title": "Castlevania - Symphony of the Night GBC",
       "url": "https://richterwilker.itch.io/castlevania-gospel-of-belmont",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://richterwilker.itch.io/castlevania-gospel-of-belmont",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -20822,9 +20740,8 @@
       "title": "Animal Crossing GBC",
       "url": "https://richterwilker.itch.io/animal-forest-gb-folk",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://richterwilker.itch.io/animal-forest-gb-folk",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -23670,9 +23587,8 @@
       "title": "Dominatrix - Port of SiN",
       "url": "https://rohit.itch.io/dominatrix",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://rohit.itch.io/dominatrix",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -24079,9 +23995,8 @@
       "title": "Space Cadet Pinball for Android",
       "url": "https://ksylvestre.itch.io/space-cadet-pinball",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://ksylvestre.itch.io/space-cadet-pinball",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -24089,9 +24004,8 @@
       "title": "3D Pinball Space Cadet in Browser",
       "url": "https://ksylvestre.itch.io/space-cadet-pinball",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://ksylvestre.itch.io/space-cadet-pinball",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -25195,7 +25109,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 2687,
@@ -25264,7 +25178,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 19
+      "consecutive_failures": 20
     },
     {
       "id": 2695,
@@ -25982,18 +25896,18 @@
       "title": "Amnesia: The Dark Descent for Android",
       "url": "https://createam.itch.io/sclerosis",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "status": "other",
+      "detail": "HTTP 429",
+      "consecutive_failures": 0
     },
     {
       "id": 2771,
       "title": "Penumbra: Black Plague for Android",
       "url": "https://createam.itch.io/antumbra",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "status": "other",
+      "detail": "HTTP 429",
+      "consecutive_failures": 0
     },
     {
       "id": 2772,
@@ -27539,7 +27453,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 16
+      "consecutive_failures": 17
     },
     {
       "id": 2942,
@@ -28522,9 +28436,8 @@
       "title": "Portalgraph NES 3D Emulator",
       "url": "https://portalgraph.itch.io/portal-nes",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://portalgraph.itch.io/portal-nes",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -28752,9 +28665,8 @@
       "title": "Metal Gear Solid VR",
       "url": "https://github.com/Baywilly/Metal-Gear-Solid-VR-Standalone",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/Baywilly/Metal-Gear-Solid-VR-Standalone",
+      "status": "other",
+      "detail": "HTTP 504",
       "consecutive_failures": 0
     },
     {
@@ -29349,8 +29261,9 @@
       "title": "Sponge Bob Square Pants: Battle for Bikini Bottom Deluxe",
       "url": "https://heavyironmodding.org/wiki/Battle_for_Bikini_Bottom_DELUXE",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://heavyironmodding.org/wiki/Battle_for_Bikini_Bottom_DELUXE",
       "consecutive_failures": 0
     },
     {
@@ -29646,9 +29559,8 @@
       "title": "Black Tiger Sega Megadrive Port",
       "url": "https://rester159.itch.io/black-tiger-md",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://rester159.itch.io/black-tiger-md",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -30186,8 +30098,9 @@
       "title": "Project Zomboid 3D Mod",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807334881",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3807334881",
       "consecutive_failures": 0
     },
     {
@@ -30486,7 +30399,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 47
+      "consecutive_failures": 48
     },
     {
       "id": 3258,
@@ -31435,7 +31348,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 13
+      "consecutive_failures": 14
     },
     {
       "id": 3355,
@@ -31632,10 +31545,9 @@
       "title": "Dead or Alive Recompilation",
       "url": "https://github.com/3dge7161/Jiggle-or-Physics",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/3dge7161/Jiggle-or-Physics",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 3377,
@@ -32094,7 +32006,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://www.lemon-web.net/applications/lemon-web-games",
+      "final_url": "https://www.lemon-web.net/html5games/minecraft/",
       "consecutive_failures": 0
     },
     {
@@ -32144,7 +32056,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://www.lemon-web.net/applications/lemon-web-games",
+      "final_url": "https://www.lemon-web.net/html5emujsv5/papermario/",
       "consecutive_failures": 0
     },
     {
@@ -32154,7 +32066,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://www.lemon-web.net/applications/lemon-web-games",
+      "final_url": "https://www.lemon-web.net/html5emujsv5/residentevil1/",
       "consecutive_failures": 0
     },
     {
@@ -32164,7 +32076,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://www.lemon-web.net/applications/lemon-web-games",
+      "final_url": "https://www.lemon-web.net/html5emujsv5/residentevil3/",
       "consecutive_failures": 0
     },
     {
@@ -32432,9 +32344,8 @@
       "title": "Bad Monday Simulator in Browser",
       "url": "https://lumpytouch.itch.io/bad-monday-simulator",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://lumpytouch.itch.io/bad-monday-simulator",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -32882,9 +32793,8 @@
       "title": "PokePath TD in Browser",
       "url": "https://khydra98.itch.io/pokepath",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://khydra98.itch.io/pokepath",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -33423,7 +33333,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 19
+      "consecutive_failures": 20
     },
     {
       "id": 3580,
@@ -33669,9 +33579,8 @@
       "title": "Dispatch Gameboy Advance Port in Browser",
       "url": "https://luckyliefe.itch.io/dispatch-gba",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://luckyliefe.itch.io/dispatch-gba",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -34408,7 +34317,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 14
+      "consecutive_failures": 15
     },
     {
       "id": 3680,
@@ -34475,8 +34384,9 @@
       "title": "Master of Defence in Browser",
       "url": "https://nomadic-ua.itch.io/master-of-defence",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://nomadic-ua.itch.io/master-of-defence",
       "consecutive_failures": 0
     },
     {
@@ -34751,9 +34661,8 @@
       "title": "Call of Mini: Dino Hunter Revival in Browser",
       "url": "https://comdh.krig.games/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://comdh.krig.games/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -34830,9 +34739,8 @@
       "title": "openSEEK in Browser",
       "url": "https://genserek.net/play/seek/?source=itch",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://genserek.net/play/seek/?source=itch",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -35160,9 +35068,8 @@
       "title": "Mechcommander Online",
       "url": "https://mechcommanderonline.com/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://mechcommanderonline.com/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -35389,8 +35296,9 @@
       "title": "RimWorld VR",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803720433",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3803720433",
       "consecutive_failures": 0
     },
     {
@@ -35500,7 +35408,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 14
+      "consecutive_failures": 15
     },
     {
       "id": 3791,
@@ -35688,7 +35596,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 3813,
@@ -36343,9 +36251,9 @@
       "title": "Athelas - TLOTR The Fellowship of the Ring, The Two Towers and The Return of the King Launcher",
       "url": "https://github.com/Shagg88/Athelas",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 3884,
@@ -37691,7 +37599,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 4052,
@@ -37900,7 +37808,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 19
+      "consecutive_failures": 20
     },
     {
       "id": 4074,
@@ -37957,9 +37865,9 @@
       "title": "Mega Man DASH: Great Adventure on 5 Islands in Browser ",
       "url": "https://liluxsaru.neocities.org/Rockman-Dash-5-Islands/Rockman-Dash-5-Islands",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 4080,
@@ -38835,9 +38743,8 @@
       "title": "Ace Combat 04: Shattered Skies PC Port",
       "url": "https://github.com/Onaga00/ProjectStonehenge",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/Onaga00/ProjectStonehenge",
+      "status": "other",
+      "detail": "HTTP 451",
       "consecutive_failures": 0
     },
     {
@@ -39884,8 +39791,9 @@
       "title": "Project Zomboid VR",
       "url": "https://steamcommunity.com/workshop/filedetails/?id=3809306528",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://steamcommunity.com/workshop/filedetails/?id=3809306528",
       "consecutive_failures": 0
     },
     {
@@ -40415,7 +40323,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 22
+      "consecutive_failures": 23
     },
     {
       "id": 4341,
@@ -41681,9 +41589,8 @@
       "title": "Mission: Impossible Recompilation ",
       "url": "https://diemilchgebendekuh.de/en/mission-impossible-n64-recompilation/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://diemilchgebendekuh.de/en/mission-impossible-n64-recompilation/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -41753,7 +41660,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 4484,
@@ -41762,7 +41669,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 4485,
@@ -41781,7 +41688,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 4487,
@@ -41800,7 +41707,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 4489,
@@ -42289,7 +42196,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 4540,
@@ -42577,7 +42484,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4569,
@@ -42683,9 +42590,8 @@
       "title": "Gears of War E-Day VR",
       "url": "https://pcvrgamer.net/gears-of-war-e-day/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://pcvrgamer.net/gears-of-war-e-day/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -43083,9 +42989,8 @@
       "title": "LittleLittleBigPlanet 3 PC Port",
       "url": "https://lbppc.com/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://lbppc.com/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -43394,7 +43299,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 4651,
@@ -43403,7 +43308,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4652,
@@ -43761,7 +43666,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 4688,
@@ -43910,7 +43815,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 4704,
@@ -45058,7 +44963,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "id": 4819,
@@ -45067,7 +44972,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "id": 4820,
@@ -45574,9 +45479,8 @@
       "title": "Sunset Riders NEO GEO Port",
       "url": "https://bendk97.itch.io/sunset-riders-neo-geo",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://bendk97.itch.io/sunset-riders-neo-geo",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -45594,8 +45498,9 @@
       "title": "Teenage Mutant Ninja Turtles Arcade NEO GEO Port",
       "url": "https://arcadeperfectports.itch.io/tmht-ng",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://arcadeperfectports.itch.io/tmht-ng",
       "consecutive_failures": 0
     },
     {
@@ -45874,7 +45779,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "id": 4901,
@@ -46021,9 +45926,8 @@
       "title": "Teenage Mutant Ninja Turtles Arcade Sega Megadrive Port",
       "url": "https://valenzuelagustavo.itch.io/tmnt-arcade-game-megadrive-port",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://valenzuelagustavo.itch.io/tmnt-arcade-game-megadrive-port",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
