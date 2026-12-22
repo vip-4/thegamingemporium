@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T11:55:47.231074+00:00",
+  "checked_at": "2026-12-22T11:16:24.795162+00:00",
   "total": 4825,
   "results": [
     {
@@ -731,9 +731,9 @@
       "title": "Famidash",
       "url": "https://kandowontu.itch.io/famidash",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 79,
@@ -975,9 +975,9 @@
       "title": "Hayato's Journey",
       "url": "https://master-linkuei.itch.io/hayatos-journey",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 104,
@@ -2721,8 +2721,9 @@
       "title": "Super Freaks Ultimate Edition Turbo",
       "url": "https://mr-freaks.itch.io/super-freaks-1-ultimate-edition",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://mr-freaks.itch.io/super-freaks-1-ultimate-edition",
       "consecutive_failures": 0
     },
     {
@@ -3043,7 +3044,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 321,
@@ -4032,8 +4033,9 @@
       "title": "Dogwalk",
       "url": "https://blenderstudio.itch.io/dogwalk",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://blenderstudio.itch.io/dogwalk",
       "consecutive_failures": 0
     },
     {
@@ -4239,9 +4241,8 @@
       "title": "FreeCol",
       "url": "https://www.freecol.org/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.freecol.org/",
+      "status": "other",
+      "detail": "HTTP 503",
       "consecutive_failures": 0
     },
     {
@@ -4307,8 +4308,9 @@
       "title": "Friday Night Funkin'",
       "url": "https://ninja-muffin24.itch.io/funkin",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://ninja-muffin24.itch.io/funkin",
       "consecutive_failures": 0
     },
     {
@@ -7973,7 +7975,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=nojs&band=watch&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=b374275f390c8408c96993c41eaba2bea48d1f32022f76ff50a9f061e1f937d1&aud=forums.civfanatics.com&aid=d2dfa15127a9d7c34d4cc715996a33d9",
+      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=nojs&band=watch&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=08802fb7fa357ee0533b08befefb99badb85f51bb6017d6877a157b524e8901b&aud=forums.civfanatics.com&aid=29e9cf470acca05f10cc9f142811408e",
       "consecutive_failures": 0
     },
     {
@@ -8730,9 +8732,8 @@
       "title": "NBA Jam Legends on Fire Edition",
       "url": "https://forums.nba-live.com/viewtopic.php?f=72&t=114923",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://forums.nba-live.com/viewtopic.php?f=72&t=114923",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -8930,7 +8931,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 64
+      "consecutive_failures": 65
     },
     {
       "id": 934,
@@ -11789,9 +11790,8 @@
       "title": "Eddie's puzzleTime - Gameboy",
       "url": "https://www.gamesthatwerent.com/2019/11/eddies-puzzle-time-nintendo-game-boy-released/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.gamesthatwerent.com/2019/11/eddies-puzzle-time-nintendo-game-boy-released/",
+      "status": "other",
+      "detail": "TimeoutError",
       "consecutive_failures": 0
     },
     {
@@ -13466,7 +13466,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 64
+      "consecutive_failures": 65
     },
     {
       "id": 1468,
@@ -13699,8 +13699,9 @@
       "title": "Surge Engine",
       "url": "https://alemart.itch.io/opensurge",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://alemart.itch.io/opensurge",
       "consecutive_failures": 0
     },
     {
@@ -13893,8 +13894,9 @@
       "title": "The Last of Us Demake Browser Game",
       "url": "https://mourilo.itch.io/the-last-of-us-demastered?ref=retrododo.com",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://mirtilowgames.itch.io/the-last-of-us-demastered",
       "consecutive_failures": 0
     },
     {
@@ -14052,8 +14054,9 @@
       "title": "Ghosts n' Goblins 2",
       "url": "https://indieastaroth.itch.io/ghosts-and-goblins-2",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://indieastaroth.itch.io/ghosts-and-goblins-2",
       "consecutive_failures": 0
     },
     {
@@ -14289,9 +14292,8 @@
       "title": "Pingus",
       "url": "https://pingus.seul.org/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://pingus.seul.org/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -14811,8 +14813,9 @@
       "title": "Open Realm of Stars",
       "url": "https://reemax.itch.io/open-realm-of-stars",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://reemax.itch.io/open-realm-of-stars",
       "consecutive_failures": 0
     },
     {
@@ -14909,9 +14912,8 @@
       "title": "Final Fight Enhanced Edition - Amiga",
       "url": "https://www.indieretronews.com/2026/02/final-fight-enhanced-enhanced-amiga.html?spref=tw",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.indieretronews.com/2026/02/final-fight-enhanced-enhanced-amiga.html?spref=tw",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -16578,7 +16580,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 1794,
@@ -18414,8 +18416,9 @@
       "title": "What A Mario World!",
       "url": "https://ralshi.itch.io/what-a-mario-world",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://ralshi.itch.io/what-a-mario-world",
       "consecutive_failures": 0
     },
     {
@@ -18844,8 +18847,9 @@
       "title": "Celeste Classic Sega Saturn Port",
       "url": "https://en83.itch.io/celeste-classic-for-sega-saturn",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://en83.itch.io/celeste-classic-for-sega-saturn",
       "consecutive_failures": 0
     },
     {
@@ -19797,8 +19801,9 @@
       "title": "Steam Sky",
       "url": "https://thindil.itch.io/steam-sky",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://thindil.itch.io/steam-sky",
       "consecutive_failures": 0
     },
     {
@@ -19856,8 +19861,9 @@
       "title": "Seen in Liberty City - GTA 3 PSP Remake",
       "url": "https://barcode-studia.ru/mods/silc/",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://barcode-studia.ru/mods/silc/",
       "consecutive_failures": 0
     },
     {
@@ -19944,9 +19950,8 @@
       "title": "SDL Scavenger",
       "url": "https://www.macintoshrepository.org/77329-sdl-scavenger",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.macintoshrepository.org/77329-sdl-scavenger",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -20738,7 +20743,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 3186,
@@ -20747,7 +20752,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 2222,
@@ -20824,8 +20829,9 @@
       "title": "BlasNESmous - Blasphemous NES Demake",
       "url": "https://fjpolo.itch.io/blasnesmous",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://fjpolo.itch.io/blasnesmous",
       "consecutive_failures": 0
     },
     {
@@ -25146,7 +25152,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "id": 2683,
@@ -25255,7 +25261,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 2695,
@@ -25972,9 +25978,9 @@
       "title": "Amnesia: The Dark Descent for Android",
       "url": "https://createam.itch.io/sclerosis",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 2771,
@@ -25983,7 +25989,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 2772,
@@ -26729,8 +26735,9 @@
       "title": "Spelunky Classic HD for Android",
       "url": "https://yancharkin.itch.io/spelunky-classic-hd",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://yancharkin.itch.io/spelunky-classic-hd",
       "consecutive_failures": 0
     },
     {
@@ -26738,8 +26745,9 @@
       "title": "Spelunky Classic HD in Browser",
       "url": "https://yancharkin.itch.io/spelunky-classic-hd",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://yancharkin.itch.io/spelunky-classic-hd",
       "consecutive_failures": 0
     },
     {
@@ -27527,7 +27535,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 27
+      "consecutive_failures": 28
     },
     {
       "id": 2942,
@@ -29189,7 +29197,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 3119,
@@ -29493,8 +29501,9 @@
       "title": "Star Wars Trilogy Arcade Sega Dreamcast Port",
       "url": "https://toastedgreedo.itch.io/star-wars-trilogy-arcade-dreamcast",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://toastedgreedo.itch.io/star-wars-trilogy-arcade-dreamcast",
       "consecutive_failures": 0
     },
     {
@@ -30473,7 +30482,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 58
+      "consecutive_failures": 59
     },
     {
       "id": 3258,
@@ -31350,8 +31359,9 @@
       "title": "LEGO Racers Recompilation",
       "url": "https://navigatorsharp.itch.io/steponit",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://navigatorsharp.itch.io/steponit",
       "consecutive_failures": 0
     },
     {
@@ -31621,7 +31631,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 11
+      "consecutive_failures": 12
     },
     {
       "id": 3377,
@@ -32388,8 +32398,9 @@
       "title": "NSMB – Mario Vs Luigi Online in Browser",
       "url": "https://ipodtouch0218.itch.io/nsmb-mariovsluigi",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://ipodtouch0218.itch.io/nsmb-mariovsluigi",
       "consecutive_failures": 0
     },
     {
@@ -32539,7 +32550,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 3488,
@@ -32896,9 +32907,8 @@
       "title": "Abobo's Big Adventure in Browser",
       "url": "https://www.kongregate.com/en/games/pestoforce/abobos-big-adventure",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.kongregate.com/en/games/pestoforce/abobos-big-adventure",
+      "status": "other",
+      "detail": "HTTP 403",
       "consecutive_failures": 0
     },
     {
@@ -33315,9 +33325,8 @@
       "title": "NBA Street Vol. 2 - Legendary Edition",
       "url": "https://forums.nba-live.com/viewtopic.php?f=72&t=110353",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://forums.nba-live.com/viewtopic.php?f=72&t=110353",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -33395,9 +33404,9 @@
       "title": "Animal Crossing GameCube Recompilation for Android",
       "url": "https://github.com/zwaetschge/ACGC-Android-Port",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 3579,
@@ -33406,7 +33415,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 3580,
@@ -33554,7 +33563,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://apkports.com/",
+      "final_url": "https://apkports.com/game/trials-of-mana-485f1a#downloads",
       "consecutive_failures": 0
     },
     {
@@ -34391,7 +34400,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 25
+      "consecutive_failures": 26
     },
     {
       "id": 3680,
@@ -35487,7 +35496,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 25
+      "consecutive_failures": 26
     },
     {
       "id": 3791,
@@ -35675,7 +35684,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "id": 3813,
@@ -36332,7 +36341,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 3884,
@@ -37678,7 +37687,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 31
+      "consecutive_failures": 32
     },
     {
       "id": 4052,
@@ -37887,7 +37896,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 4074,
@@ -37946,7 +37955,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 4080,
@@ -39193,7 +39202,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": 4212,
@@ -40401,7 +40410,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 33
+      "consecutive_failures": 34
     },
     {
       "id": 4341,
@@ -41739,7 +41748,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 4484,
@@ -41748,7 +41757,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 4485,
@@ -41767,7 +41776,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 4487,
@@ -41786,7 +41795,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 4489,
@@ -42275,7 +42284,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 4540,
@@ -42563,7 +42572,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 34
+      "consecutive_failures": 35
     },
     {
       "id": 4569,
@@ -43380,7 +43389,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4651,
@@ -43389,7 +43398,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 34
+      "consecutive_failures": 35
     },
     {
       "id": 4652,
@@ -43747,7 +43756,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     {
       "id": 4688,
@@ -43896,7 +43905,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     {
       "id": 4704,
@@ -45044,7 +45053,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 4819,
@@ -45053,7 +45062,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 4820,
@@ -45861,7 +45870,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 4901,
