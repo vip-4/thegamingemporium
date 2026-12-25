@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T11:26:35.375578+00:00",
+  "checked_at": "2026-12-25T11:36:20.359460+00:00",
   "total": 4825,
   "results": [
     {
@@ -343,9 +343,8 @@
       "title": "Castlevania Symphony of the Night Ultimate",
       "url": "https://sotn2018br.blogspot.com/2025/11/original-name-japanese-dracula-x-gekka.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://sotn2018br.blogspot.com/2025/11/original-name-japanese-dracula-x-gekka.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -538,9 +537,8 @@
       "title": "Discworld Noir",
       "url": "https://collectionchamber.blogspot.com/2015/03/discworld-noir.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://collectionchamber.blogspot.com/2015/03/discworld-noir.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -735,7 +733,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 79,
@@ -979,7 +977,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 104,
@@ -2477,9 +2475,8 @@
       "title": "Sonic Robo Blast 32X",
       "url": "https://ssntails.srb2.org/srb32x/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://ssntails.srb2.org/srb32x/",
+      "status": "other",
+      "detail": "TimeoutError",
       "consecutive_failures": 0
     },
     {
@@ -3045,7 +3042,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": 321,
@@ -4628,9 +4625,8 @@
       "title": "Mega Man Legends PC Port",
       "url": "https://www.rockman-corner.com/2025/08/mega-man-legends-pc-port-gets.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.rockman-corner.com/2025/08/mega-man-legends-pc-port-gets.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -7977,7 +7973,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=nojs&band=watch&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=eea90df542168389c5add98e8872ab3424068685760dd283c6d1f271ae3ce516&aud=forums.civfanatics.com&aid=5aad3a3f03fcc86669b5eb945ab63c1e",
+      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=js&band=suspect&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=ce4fd6a191134a97daab94f72e79c96896e81dc034081a566f31f67c5df500df&aud=forums.civfanatics.com&aid=cb69a964b673bdd05b4e1fb816ac901f",
       "consecutive_failures": 0
     },
     {
@@ -8833,9 +8829,8 @@
       "title": "Super Smash Brothers Brawl - PMEX Remix",
       "url": "https://theoutcastersnotebook.com/post/set-up-pmex-remix-on-deck/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://theoutcastersnotebook.com/post/set-up-pmex-remix-on-deck/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -8934,7 +8929,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 67
+      "consecutive_failures": 68
     },
     {
       "id": 934,
@@ -11449,9 +11444,8 @@
       "title": "SSX 3",
       "url": "https://leonelvidals.blogspot.com/2020/03/ssx-3-hd-texture-pack.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://leonelvidals.blogspot.com/2020/03/ssx-3-hd-texture-pack.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -12083,9 +12077,8 @@
       "title": "Warcraft adventures: Lord of the Clans - PC ScummVM",
       "url": "https://collectionchamber.blogspot.com/2016/09/warcraft-adventures-lord-of-clans.html",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://collectionchamber.blogspot.com/2016/09/warcraft-adventures-lord-of-clans.html",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13471,7 +13464,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 67
+      "consecutive_failures": 68
     },
     {
       "id": 1468,
@@ -14918,9 +14911,8 @@
       "title": "Final Fight Enhanced Edition - Amiga",
       "url": "https://www.indieretronews.com/2026/02/final-fight-enhanced-enhanced-amiga.html?spref=tw",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.indieretronews.com/2026/02/final-fight-enhanced-enhanced-amiga.html?spref=tw",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -16587,7 +16579,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 1794,
@@ -20749,7 +20741,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 3186,
@@ -20758,7 +20750,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 2222,
@@ -25158,7 +25150,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 2683,
@@ -25267,7 +25259,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 33
+      "consecutive_failures": 34
     },
     {
       "id": 2695,
@@ -25986,7 +25978,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 2771,
@@ -25995,7 +25987,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 2772,
@@ -26861,9 +26853,8 @@
       "title": "Wolfenstein: Enemy Territory for Android",
       "url": "https://www.etlegacy.com/download",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.etlegacy.com/download",
+      "status": "other",
+      "detail": "TimeoutError",
       "consecutive_failures": 0
     },
     {
@@ -27541,7 +27532,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 2942,
@@ -29203,7 +29194,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 3119,
@@ -30488,7 +30479,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 61
+      "consecutive_failures": 62
     },
     {
       "id": 3258,
@@ -31637,7 +31628,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 14
+      "consecutive_failures": 15
     },
     {
       "id": 3377,
@@ -32556,7 +32547,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 13
+      "consecutive_failures": 14
     },
     {
       "id": 3488,
@@ -33414,7 +33405,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "id": 3579,
@@ -33423,7 +33414,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 33
+      "consecutive_failures": 34
     },
     {
       "id": 3580,
@@ -33609,10 +33600,9 @@
       "title": "Sonic Adventure Recompilation",
       "url": "https://github.com/sonicfreak1337/SARecomp",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/sonicfreak1337/SARecomp",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 3596,
@@ -34167,10 +34157,9 @@
       "title": "The Legend of Zelda A Link to the Past Companion PC Port",
       "url": "https://github.com/rages4calm/zelda-companion",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/rages4calm/zelda-companion",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 3652,
@@ -34408,7 +34397,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 28
+      "consecutive_failures": 29
     },
     {
       "id": 3680,
@@ -35504,7 +35493,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 28
+      "consecutive_failures": 29
     },
     {
       "id": 3791,
@@ -35692,7 +35681,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     {
       "id": 3813,
@@ -36349,7 +36338,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 3884,
@@ -37695,7 +37684,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 34
+      "consecutive_failures": 35
     },
     {
       "id": 4052,
@@ -37904,7 +37893,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 33
+      "consecutive_failures": 34
     },
     {
       "id": 4074,
@@ -37963,7 +37952,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 4080,
@@ -39211,7 +39200,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     {
       "id": 4212,
@@ -40419,7 +40408,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 36
+      "consecutive_failures": 37
     },
     {
       "id": 4341,
@@ -41757,7 +41746,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4484,
@@ -41766,7 +41755,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4485,
@@ -41785,7 +41774,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4487,
@@ -41804,7 +41793,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4489,
@@ -41933,7 +41922,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4502,
@@ -42292,7 +42281,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4540,
@@ -42341,7 +42330,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4545,
@@ -42579,7 +42568,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 37
+      "consecutive_failures": 38
     },
     {
       "id": 4569,
@@ -43015,9 +43004,8 @@
       "title": "Contra in Browser",
       "url": "https://contragame.dev/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://contragame.dev/",
+      "status": "other",
+      "detail": "TimeoutError",
       "consecutive_failures": 0
     },
     {
@@ -43055,9 +43043,8 @@
       "title": "Street Fighter 2 Champion Edition for Android",
       "url": "https://www.streetfightgame.com/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.streetfightgame.com/",
+      "status": "other",
+      "detail": "TimeoutError",
       "consecutive_failures": 0
     },
     {
@@ -43377,7 +43364,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4649,
@@ -43396,7 +43383,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 26
+      "consecutive_failures": 27
     },
     {
       "id": 4651,
@@ -43405,7 +43392,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 37
+      "consecutive_failures": 38
     },
     {
       "id": 4652,
@@ -43763,7 +43750,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 24
+      "consecutive_failures": 25
     },
     {
       "id": 4688,
@@ -43910,9 +43897,9 @@
       "title": "The Legend of Zelda: Echoes of Wisdom Recompilation 2",
       "url": "https://github.com/requiemjota88/EoWRecomp",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 11
+      "status": "other",
+      "detail": "HTTP 429",
+      "consecutive_failures": 0
     },
     {
       "id": 4704,
@@ -44009,9 +43996,8 @@
       "title": "Dead Space: Sabotage PC Port 2",
       "url": "https://github.com/daniyalshakeel5/Dead-Space-Mobile-PC-port",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/Vandal438642/Dead-Space-Mobile-PC-port",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -44019,9 +44005,8 @@
       "title": "Pokémon Emerald HD-2D Conversion",
       "url": "https://github.com/marcoscodas/bravely-emerald",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/marcoscodas/bravely-emerald",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -44029,9 +44014,8 @@
       "title": "F-Zero Recompilation 3",
       "url": "https://github.com/RetroPortingToolKit/F-ZeroForever",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/RetroPortingToolKit/F-ZeroForever",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -44039,9 +44023,8 @@
       "title": "Harbour - PC Port Launcher",
       "url": "https://github.com/goodthanksdev/harbour",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/onedeck-launcher/onedeck",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -44650,7 +44633,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4778,
@@ -45059,7 +45042,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "id": 4819,
@@ -45068,7 +45051,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "id": 4820,
@@ -45876,7 +45859,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "id": 4901,
