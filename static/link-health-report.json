@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T12:12:42.127796+00:00",
+  "checked_at": "2027-01-01T12:27:47.704938+00:00",
   "total": 4825,
   "results": [
     {
@@ -735,7 +735,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 79,
@@ -762,8 +762,9 @@
       "title": "Final Fantasy Renaissance",
       "url": "https://www.rengames.us/ffr",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://www.rengames.us/ffr",
       "consecutive_failures": 0
     },
     {
@@ -978,7 +979,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 104,
@@ -3046,7 +3047,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 321,
@@ -5128,9 +5129,8 @@
       "title": "RVGL - Re-Volt Port",
       "url": "https://rvgl.org/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://rvgl.org/",
+      "status": "other",
+      "detail": "HTTP 502",
       "consecutive_failures": 0
     },
     {
@@ -7978,7 +7978,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=nojs&band=watch&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=0b3238ef8da2540e4e76a4b91b01ff910a276ddc8a642f30348346053ce06098&aud=forums.civfanatics.com&aid=90c7c9b134344c5d998cfc0772e4535d",
+      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=js&band=suspect&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=44feb84e90a01a61334c361cbc714d9be6e014fc0a2e6d8d93d0c4fae53ab722&aud=forums.civfanatics.com&aid=e79e4daf145fc294bf5362054861db23",
       "consecutive_failures": 0
     },
     {
@@ -8935,7 +8935,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 74
+      "consecutive_failures": 75
     },
     {
       "id": 934,
@@ -13470,9 +13470,9 @@
       "title": "Waydroid on SteamOS - Android on Steam Deck",
       "url": "https://decky.net/en-eu/blogs/news/android-auf-dem-steam-deck",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 74
+      "status": "other",
+      "detail": "HTTP 403",
+      "consecutive_failures": 0
     },
     {
       "id": 1468,
@@ -16589,7 +16589,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 1794,
@@ -19958,9 +19958,8 @@
       "title": "SDL Scavenger",
       "url": "https://www.macintoshrepository.org/77329-sdl-scavenger",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.macintoshrepository.org/77329-sdl-scavenger",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -20752,7 +20751,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 17
+      "consecutive_failures": 18
     },
     {
       "id": 3186,
@@ -20761,7 +20760,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 17
+      "consecutive_failures": 18
     },
     {
       "id": 2222,
@@ -25160,7 +25159,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 14
+      "consecutive_failures": 15
     },
     {
       "id": 2683,
@@ -25269,7 +25268,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 40
+      "consecutive_failures": 41
     },
     {
       "id": 2695,
@@ -25988,7 +25987,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 2771,
@@ -25997,7 +25996,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 19
+      "consecutive_failures": 20
     },
     {
       "id": 2772,
@@ -27543,7 +27542,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 37
+      "consecutive_failures": 38
     },
     {
       "id": 2942,
@@ -28019,9 +28018,10 @@
       "title": "Road Rash 64 Recompilation",
       "url": "https://github.com/linkssy2/RoadRash64Recompiled",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/linkssy2/RoadRash64Recompiled",
+      "consecutive_failures": 0
     },
     {
       "id": 2992,
@@ -29204,7 +29204,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 17
+      "consecutive_failures": 18
     },
     {
       "id": 3119,
@@ -29600,7 +29600,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": 3159,
@@ -30488,7 +30488,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 68
+      "consecutive_failures": 69
     },
     {
       "id": 3258,
@@ -31637,7 +31637,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 3377,
@@ -32496,7 +32496,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 3481,
@@ -32555,7 +32555,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 3488,
@@ -33331,8 +33331,9 @@
       "title": "NBA Street Vol. 2 - Legendary Edition",
       "url": "https://forums.nba-live.com/viewtopic.php?f=72&t=110353",
       "hidden": false,
-      "status": "other",
-      "detail": "URLError",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://forums.nba-live.com/viewtopic.php?f=72&t=110353",
       "consecutive_failures": 0
     },
     {
@@ -33412,7 +33413,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 11
+      "consecutive_failures": 12
     },
     {
       "id": 3579,
@@ -33421,7 +33422,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 40
+      "consecutive_failures": 41
     },
     {
       "id": 3580,
@@ -33609,7 +33610,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 3596,
@@ -34166,7 +34167,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 3652,
@@ -34243,9 +34244,10 @@
       "title": "Urban Chaos: Riot Response — Burner Edition Recompilation",
       "url": "https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/linkssy2/UrbanChaosRiotResponseBurnerEdition",
+      "consecutive_failures": 0
     },
     {
       "id": 3661,
@@ -34403,7 +34405,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 35
+      "consecutive_failures": 36
     },
     {
       "id": 3680,
@@ -35498,7 +35500,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 35
+      "consecutive_failures": 36
     },
     {
       "id": 3791,
@@ -35685,7 +35687,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 28
+      "consecutive_failures": 29
     },
     {
       "id": 3813,
@@ -36343,7 +36345,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 22
+      "consecutive_failures": 23
     },
     {
       "id": 3884,
@@ -37689,7 +37691,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 41
+      "consecutive_failures": 42
     },
     {
       "id": 4052,
@@ -37898,7 +37900,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 40
+      "consecutive_failures": 41
     },
     {
       "id": 4074,
@@ -37957,7 +37959,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 22
+      "consecutive_failures": 23
     },
     {
       "id": 4080,
@@ -38726,7 +38728,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://github.com/gminustwo/primerecomp",
+      "final_url": "https://github.com/gminustwo/reprimed",
       "consecutive_failures": 0
     },
     {
@@ -39205,7 +39207,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 4212,
@@ -40341,9 +40343,9 @@
       "title": "Beyond Oasis Recompilation",
       "url": "https://github.com/OriginalSwayze/beyond-oasis-recomp",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 4334,
@@ -40370,9 +40372,10 @@
       "title": "Darkwatch: Darker Edition PC Port",
       "url": "https://github.com/linkssy2/DarkwatchDarkerEdition",
       "hidden": false,
-      "status": "broken",
-      "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/linkssy2/DarkwatchDarkerEdition",
+      "consecutive_failures": 0
     },
     {
       "id": 4337,
@@ -40411,7 +40414,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 43
+      "consecutive_failures": 44
     },
     {
       "id": 4341,
@@ -40468,9 +40471,9 @@
       "title": "Streets of Rage Recompilation 2",
       "url": "https://github.com/OriginalSwayze/Streets-Of-Rage-Recomp",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 4347,
@@ -40788,7 +40791,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 4382,
@@ -41587,7 +41590,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4467,
@@ -41746,7 +41749,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 4484,
@@ -41755,7 +41758,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 4485,
@@ -41774,7 +41777,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 4487,
@@ -41793,7 +41796,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 4489,
@@ -41922,7 +41925,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 4502,
@@ -42281,15 +42284,16 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 30
+      "consecutive_failures": 31
     },
     {
       "id": 4540,
       "title": "MediEvil PS4 Recompilation 2",
       "url": "https://github.com/BevelTipDrip/medievil_2019_pc_port",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/BevelTipDrip/medievil-dans-revival",
       "consecutive_failures": 0
     },
     {
@@ -42307,8 +42311,9 @@
       "title": "Soul Sacrifice Delta Recompilation ",
       "url": "https://github.com/vita-recomps/ss-delta",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/vita-recomps/ss-delta",
       "consecutive_failures": 0
     },
     {
@@ -42316,8 +42321,9 @@
       "title": "Gravity Rush Remastered and Gravity Rush 2 PC Ports",
       "url": "https://github.com/qnfn/GRport",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/qnfn/GRport",
       "consecutive_failures": 0
     },
     {
@@ -42325,17 +42331,18 @@
       "title": "Deception IV: The Nightmare Princess Recompilation ",
       "url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 4545,
       "title": "Super Mario Bros. Wonder PC Port",
       "url": "https://github.com/vfjoo888/SuperWonders",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/vfjoo888/SuperWonders",
       "consecutive_failures": 0
     },
     {
@@ -42343,8 +42350,9 @@
       "title": "Xenoblade Chronicles 3 PC Port",
       "url": "https://github.com/jmars125/xc3-recomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/jmars125/xc3-recomp",
       "consecutive_failures": 0
     },
     {
@@ -42352,8 +42360,9 @@
       "title": "Guitar Hero: Warriors of Rock PC Port",
       "url": "https://github.com/ElGuslml/GHWoRRecomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/ElGuslml/GHWoR-Ultimate-Edition",
       "consecutive_failures": 0
     },
     {
@@ -42361,8 +42370,9 @@
       "title": "Guitar Hero 5 PC Port",
       "url": "https://github.com/ElGuslml/GH5Recomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/ElGuslml/GH5Recomp",
       "consecutive_failures": 0
     },
     {
@@ -42370,8 +42380,9 @@
       "title": "Band Hero PC Port",
       "url": "https://github.com/ElGuslml/BandHRecomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/ElGuslml/BandHRecomp",
       "consecutive_failures": 0
     },
     {
@@ -42379,8 +42390,9 @@
       "title": "TimeSplitters 2 Recompilation ",
       "url": "https://github.com/Destinity13/TimeSplitters-2-Native-Linux-Recomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
       "consecutive_failures": 0
     },
     {
@@ -42388,8 +42400,9 @@
       "title": "Halo: Fireteam Raven PC Port",
       "url": "https://github.com/wuzzy450/OpenRaven",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/wuzzy450/OpenRaven",
       "consecutive_failures": 0
     },
     {
@@ -42397,8 +42410,9 @@
       "title": "Unifideck - A Decky Loader plugin that brings together Steam, Epic Games Store, GOG, Amazon Games, Ubisoft Connect, Battle.net, GameVault, itch.io, and Xbox Cloud Gaming in a single library experience on Steam Deck",
       "url": "https://github.com/mubaraknumann/unifideck",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/mubaraknumann/unifideck",
       "consecutive_failures": 0
     },
     {
@@ -42406,8 +42420,9 @@
       "title": "Final Fantasy 7 Recompilation for Android",
       "url": "https://github.com/bhuiyah/ff7-recomp-android",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/bhuiyah/ff7-recomp-android",
       "consecutive_failures": 0
     },
     {
@@ -42415,8 +42430,9 @@
       "title": "Red Dead Revolver Recompilation 2",
       "url": "https://github.com/TGP482/RDR-XBERecomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/TGP482/RDR-XBERecomp",
       "consecutive_failures": 0
     },
     {
@@ -42424,8 +42440,9 @@
       "title": "Gears of War 3 Recompilation",
       "url": "https://github.com/GloriousEggroll/squarehole360",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/GloriousEggroll/squarehole360",
       "consecutive_failures": 0
     },
     {
@@ -42442,8 +42459,9 @@
       "title": "Pac-Man Recompilation 2",
       "url": "https://github.com/coprsegrinder/PacAppleIIComp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/coprsegrinder/PacAppleIIComp",
       "consecutive_failures": 0
     },
     {
@@ -42451,8 +42469,9 @@
       "title": "The Legend of Zelda The Wind Waker HD Recompilation 2",
       "url": "https://github.com/fabricioply/Wind-Waker-HD-PT-BR",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/fabricioply/Wind-Waker-HD-PT-BR",
       "consecutive_failures": 0
     },
     {
@@ -42460,8 +42479,9 @@
       "title": "Bomberman Online Recompilation ",
       "url": "https://github.com/nvd123-YT/BombermanOnlineRecomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/nvd123-YT/BombermanOnlineRecomp",
       "consecutive_failures": 0
     },
     {
@@ -42469,8 +42489,9 @@
       "title": "Mortal Kombat: Shaolin Monks Recompilation 2",
       "url": "https://github.com/OAleex/OpenShao",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/OAleex/OpenShao",
       "consecutive_failures": 0
     },
     {
@@ -42478,8 +42499,9 @@
       "title": "Green Day: Rock Band Recompilation ",
       "url": "https://github.com/mercurialw0rld/greendayrockband-recomp",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/mercurialw0rld/greendayrockband-recomp",
       "consecutive_failures": 0
     },
     {
@@ -42487,8 +42509,9 @@
       "title": "Sonic Riders: Zero Gravity Recompilation ",
       "url": "https://github.com/KnivesDevilish/SR-ZGS",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 429",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://github.com/KnivesDevilish/SR-Source",
       "consecutive_failures": 0
     },
     {
@@ -42548,7 +42571,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 44
+      "consecutive_failures": 45
     },
     {
       "id": 4569,
@@ -43346,7 +43369,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 4649,
@@ -43365,7 +43388,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 33
+      "consecutive_failures": 34
     },
     {
       "id": 4651,
@@ -43374,7 +43397,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 44
+      "consecutive_failures": 45
     },
     {
       "id": 4652,
@@ -43563,7 +43586,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4671,
@@ -43731,7 +43754,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 31
+      "consecutive_failures": 32
     },
     {
       "id": 4688,
@@ -43880,7 +43903,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 6
+      "consecutive_failures": 7
     },
     {
       "id": 4704,
@@ -44618,7 +44641,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 9
+      "consecutive_failures": 10
     },
     {
       "id": 4778,
@@ -45027,7 +45050,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 25
+      "consecutive_failures": 26
     },
     {
       "id": 4819,
@@ -45036,7 +45059,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 25
+      "consecutive_failures": 26
     },
     {
       "id": 4820,
@@ -45453,10 +45476,9 @@
       "title": "Tekken 3 Sega Saturn Port ",
       "url": "https://celsowm.itch.io/tekken-3-saturn-demo",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://celsowm.itch.io/tekken-3-saturn-demo",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 4862,
@@ -45842,9 +45864,9 @@
       "title": "MotorStorm: Pacific Rift PC Port",
       "url": "https://github.com/papand7/motorstorm-pacific-rift-native",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 4901,
