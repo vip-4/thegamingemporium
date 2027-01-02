@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T12:27:47.704938+00:00",
+  "checked_at": "2027-01-02T11:21:10.256456+00:00",
   "total": 4825,
   "results": [
     {
@@ -274,9 +274,8 @@
       "title": "Castlevania Haunted Castle 2",
       "url": "https://retrolorean.com/en/castlevania-haunted-castle-2-10730",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://retrolorean.com/en/castlevania-haunted-castle-2-10730",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -343,9 +342,8 @@
       "title": "Castlevania Symphony of the Night Ultimate",
       "url": "https://sotn2018br.blogspot.com/2025/11/original-name-japanese-dracula-x-gekka.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://sotn2018br.blogspot.com/2025/11/original-name-japanese-dracula-x-gekka.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -538,9 +536,8 @@
       "title": "Discworld Noir",
       "url": "https://collectionchamber.blogspot.com/2015/03/discworld-noir.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://collectionchamber.blogspot.com/2015/03/discworld-noir.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -735,7 +732,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 11
+      "consecutive_failures": 12
     },
     {
       "id": 79,
@@ -979,7 +976,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 11
+      "consecutive_failures": 12
     },
     {
       "id": 104,
@@ -1408,9 +1405,8 @@
       "title": "Mega Man Legends - Rockman DASH: Great adventureon 5 Islands",
       "url": "https://www.rockman-corner.com/2025/03/rockman-dash-great-adventure-on-5.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.rockman-corner.com/2025/03/rockman-dash-great-adventure-on-5.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -2479,9 +2475,8 @@
       "title": "Sonic Robo Blast 32X",
       "url": "https://ssntails.srb2.org/srb32x/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://ssntails.srb2.org/srb32x/",
+      "status": "other",
+      "detail": "TimeoutError",
       "consecutive_failures": 0
     },
     {
@@ -3047,7 +3042,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 13
+      "consecutive_failures": 14
     },
     {
       "id": 321,
@@ -3947,9 +3942,8 @@
       "title": "Daggerfall Unity",
       "url": "https://www.dfworkshop.net/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.dfworkshop.net/",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -4233,9 +4227,8 @@
       "title": "FreeCiv",
       "url": "https://www.freeciv.org/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.freeciv.org/",
+      "status": "other",
+      "detail": "URLError",
       "consecutive_failures": 0
     },
     {
@@ -4630,9 +4623,8 @@
       "title": "Mega Man Legends PC Port",
       "url": "https://www.rockman-corner.com/2025/08/mega-man-legends-pc-port-gets.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://www.rockman-corner.com/2025/08/mega-man-legends-pc-port-gets.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -5129,8 +5121,9 @@
       "title": "RVGL - Re-Volt Port",
       "url": "https://rvgl.org/",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 502",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://rvgl.org/",
       "consecutive_failures": 0
     },
     {
@@ -7978,7 +7971,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=js&band=suspect&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=44feb84e90a01a61334c361cbc714d9be6e014fc0a2e6d8d93d0c4fae53ab722&aud=forums.civfanatics.com&aid=e79e4daf145fc294bf5362054861db23",
+      "final_url": "https://forums.civfanatics.com/.stile/challenge?rung=js&band=suspect&return=%2Fforums%2Fciv4-caveman-2-cosmos.449%2F&sig=1c868f99872356839451917028f6993ba564d5e9fd903c66de96a40c17ec82d3&aud=forums.civfanatics.com&aid=5a68d3ff0aeacb8044fed7dfc89ef5b2",
       "consecutive_failures": 0
     },
     {
@@ -8189,9 +8182,8 @@
       "title": "Dyson Sphere Program - Co-op Mod",
       "url": "https://thunderstore.io/c/dyson-sphere-program/p/nebula/NebulaMultiplayerMod/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://thunderstore.io/c/dyson-sphere-program/p/nebula/NebulaMultiplayerMod/",
+      "status": "other",
+      "detail": "TimeoutError",
       "consecutive_failures": 0
     },
     {
@@ -8935,7 +8927,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 75
+      "consecutive_failures": 76
     },
     {
       "id": 934,
@@ -11451,9 +11443,8 @@
       "title": "SSX 3",
       "url": "https://leonelvidals.blogspot.com/2020/03/ssx-3-hd-texture-pack.html?m=1",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://leonelvidals.blogspot.com/2020/03/ssx-3-hd-texture-pack.html?m=1",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -12085,9 +12076,8 @@
       "title": "Warcraft adventures: Lord of the Clans - PC ScummVM",
       "url": "https://collectionchamber.blogspot.com/2016/09/warcraft-adventures-lord-of-clans.html",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://collectionchamber.blogspot.com/2016/09/warcraft-adventures-lord-of-clans.html",
+      "status": "other",
+      "detail": "HTTP 429",
       "consecutive_failures": 0
     },
     {
@@ -13123,8 +13113,9 @@
       "title": "The Hybrid Front - Genesis Mega Drive",
       "url": "https://nebulous.group/index.php/projects/translations/hybrid-front/#cmtoc_anchor_id_4",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 500",
+      "status": "working",
+      "detail": "HTTP 200",
+      "final_url": "https://nebulous.group/index.php/projects/translations/hybrid-front/#cmtoc_anchor_id_4",
       "consecutive_failures": 0
     },
     {
@@ -13470,9 +13461,9 @@
       "title": "Waydroid on SteamOS - Android on Steam Deck",
       "url": "https://decky.net/en-eu/blogs/news/android-auf-dem-steam-deck",
       "hidden": false,
-      "status": "other",
-      "detail": "HTTP 403",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 1468,
@@ -16589,7 +16580,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 31
+      "consecutive_failures": 32
     },
     {
       "id": 1794,
@@ -20751,7 +20742,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "id": 3186,
@@ -20760,7 +20751,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "id": 2222,
@@ -23797,7 +23788,7 @@
       "hidden": false,
       "status": "working",
       "detail": "HTTP 200",
-      "final_url": "https://github.com/HarbourMasters/Lighthouse/releases/tag/1.0.0",
+      "final_url": "https://github.com/JiggyIndustries/Lighthouse/releases/tag/1.0.0",
       "consecutive_failures": 0
     },
     {
@@ -25010,10 +25001,9 @@
       "title": "Descent Descent II – DXX-Rebirth in Browser",
       "url": "https://midzer.de/wasm/descent1/",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://midzer.de/wasm/descent1/",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 2664,
@@ -25159,7 +25149,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 15
+      "consecutive_failures": 16
     },
     {
       "id": 2683,
@@ -25268,7 +25258,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 41
+      "consecutive_failures": 42
     },
     {
       "id": 2695,
@@ -25987,7 +25977,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 11
+      "consecutive_failures": 12
     },
     {
       "id": 2771,
@@ -25996,7 +25986,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 20
+      "consecutive_failures": 21
     },
     {
       "id": 2772,
@@ -27542,7 +27532,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 38
+      "consecutive_failures": 39
     },
     {
       "id": 2942,
@@ -29204,7 +29194,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "id": 3119,
@@ -29600,7 +29590,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 6
+      "consecutive_failures": 7
     },
     {
       "id": 3159,
@@ -30488,7 +30478,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 69
+      "consecutive_failures": 70
     },
     {
       "id": 3258,
@@ -31637,7 +31627,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 3377,
@@ -32496,7 +32486,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "id": 3481,
@@ -32555,7 +32545,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 21
+      "consecutive_failures": 22
     },
     {
       "id": 3488,
@@ -33413,7 +33403,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 12
+      "consecutive_failures": 13
     },
     {
       "id": 3579,
@@ -33422,7 +33412,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 41
+      "consecutive_failures": 42
     },
     {
       "id": 3580,
@@ -33610,7 +33600,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     {
       "id": 3596,
@@ -34167,7 +34157,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 8
+      "consecutive_failures": 9
     },
     {
       "id": 3652,
@@ -34405,7 +34395,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 36
+      "consecutive_failures": 37
     },
     {
       "id": 3680,
@@ -34662,10 +34652,9 @@
       "title": "Bully: Anniversary Edition PS Vita Port",
       "url": "https://github.com/delon5/bully_vita",
       "hidden": false,
-      "status": "working",
-      "detail": "HTTP 200",
-      "final_url": "https://github.com/delon5/bully_vita",
-      "consecutive_failures": 0
+      "status": "monitoring",
+      "detail": "HTTP 404 (awaiting next daily check)",
+      "consecutive_failures": 1
     },
     {
       "id": 3709,
@@ -35500,7 +35489,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 36
+      "consecutive_failures": 37
     },
     {
       "id": 3791,
@@ -35687,7 +35676,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 29
+      "consecutive_failures": 30
     },
     {
       "id": 3813,
@@ -36345,7 +36334,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 3884,
@@ -37691,7 +37680,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 42
+      "consecutive_failures": 43
     },
     {
       "id": 4052,
@@ -37900,7 +37889,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 41
+      "consecutive_failures": 42
     },
     {
       "id": 4074,
@@ -37959,7 +37948,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 23
+      "consecutive_failures": 24
     },
     {
       "id": 4080,
@@ -39207,7 +39196,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 16
+      "consecutive_failures": 17
     },
     {
       "id": 4212,
@@ -40345,7 +40334,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4334,
@@ -40414,7 +40403,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 44
+      "consecutive_failures": 45
     },
     {
       "id": 4341,
@@ -40473,7 +40462,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4347,
@@ -40791,7 +40780,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 4
+      "consecutive_failures": 5
     },
     {
       "id": 4382,
@@ -41590,7 +41579,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 4467,
@@ -41749,7 +41738,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 31
+      "consecutive_failures": 32
     },
     {
       "id": 4484,
@@ -41758,7 +41747,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 31
+      "consecutive_failures": 32
     },
     {
       "id": 4485,
@@ -41777,7 +41766,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 31
+      "consecutive_failures": 32
     },
     {
       "id": 4487,
@@ -41796,7 +41785,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 31
+      "consecutive_failures": 32
     },
     {
       "id": 4489,
@@ -41925,7 +41914,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 4502,
@@ -42284,7 +42273,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 31
+      "consecutive_failures": 32
     },
     {
       "id": 4540,
@@ -42331,9 +42320,9 @@
       "title": "Deception IV: The Nightmare Princess Recompilation ",
       "url": "https://github.com/rcostanza/Deception-IV-NightmarePrincess-recomp",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 4545,
@@ -42571,7 +42560,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 45
+      "consecutive_failures": 46
     },
     {
       "id": 4569,
@@ -43369,7 +43358,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 4649,
@@ -43388,7 +43377,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 34
+      "consecutive_failures": 35
     },
     {
       "id": 4651,
@@ -43397,7 +43386,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 45
+      "consecutive_failures": 46
     },
     {
       "id": 4652,
@@ -43586,7 +43575,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 3
+      "consecutive_failures": 4
     },
     {
       "id": 4671,
@@ -43754,7 +43743,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 32
+      "consecutive_failures": 33
     },
     {
       "id": 4688,
@@ -43903,7 +43892,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 7
+      "consecutive_failures": 8
     },
     {
       "id": 4704,
@@ -44641,7 +44630,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": 4778,
@@ -45050,7 +45039,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 26
+      "consecutive_failures": 27
     },
     {
       "id": 4819,
@@ -45059,7 +45048,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 26
+      "consecutive_failures": 27
     },
     {
       "id": 4820,
@@ -45476,9 +45465,9 @@
       "title": "Tekken 3 Sega Saturn Port ",
       "url": "https://celsowm.itch.io/tekken-3-saturn-demo",
       "hidden": false,
-      "status": "monitoring",
-      "detail": "HTTP 404 (awaiting next daily check)",
-      "consecutive_failures": 1
+      "status": "broken",
+      "detail": "HTTP 404",
+      "consecutive_failures": 2
     },
     {
       "id": 4862,
@@ -45866,7 +45855,7 @@
       "hidden": false,
       "status": "broken",
       "detail": "HTTP 404",
-      "consecutive_failures": 2
+      "consecutive_failures": 3
     },
     {
       "id": 4901,
